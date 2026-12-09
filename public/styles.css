@@ -347,3 +347,9 @@ h3{margin:0;font-size:13px;font-weight:600;text-transform:uppercase;letter-spaci
 .store-tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .store-tabs::-webkit-scrollbar{display:none}
 .stab{flex:1 0 auto}
+
+/* Walmart (orange) */
+.st-walmart .sec-title{color:#FFB15C}.st-walmart .sec-title::after{background:#E07B14}
+.st-walmart .rec-row{border-left:3px solid #E07B14}
+.stab.st-walmart .dot{background:#FFB15C}
+.meta.st-walmart .st{color:#FFB15C}
