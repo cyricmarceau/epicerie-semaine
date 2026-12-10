@@ -1,5 +1,5 @@
 {
-  "semaine": "Du jeudi 3 au mercredi 9 décembre 2026",
+  "semaine": "Du jeudi 10 au mercredi 16 décembre 2026",
   "portionsBase": 2,
   "epiceries": [
     {
@@ -7,47 +7,59 @@
       "nom": "Maxi",
       "recettes": [
         {
-          "nom": "Tacos de poulet grillé aux épices et salsa douce",
-          "temps": "30 min",
+          "nom": "Pilons de poulet rôtis à l’orange, pommes de terre et choux de Bruxelles",
+          "temps": "50 min",
           "icone": "poulet",
-          "proteines": 39,
+          "proteines": 40,
           "ingredients": [
             {
-              "nom": "Poitrines de poulet désossées sans peau, format club",
-              "aubaine": "4,98 $/lb (10,98 $/kg)",
-              "qte": 0.75,
+              "nom": "Pilons de poulet",
+              "aubaine": "2,44 $/lb (5,39 $/kg)",
+              "qte": 1.25,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 4.98,
+              "prixUnite": 2.44,
               "achat": {
-                "qte": 2.5,
-                "label": "format club (≈ 2,5 lb)",
+                "qte": 3,
+                "label": "barquette (≈ 3 lb)",
                 "estime": true
               }
             },
             {
-              "nom": "Tortillas Mejicano 10 po, 540 g",
-              "aubaine": "3,88 $",
-              "qte": 4,
-              "unite": "tortilla",
-              "pas": 1,
-              "prixUnite": 0.388,
+              "nom": "Oranges, sac de 3 lb",
+              "aubaine": "3,49 $",
+              "qte": 2,
+              "unite": "orange",
+              "pas": 0.5,
+              "prixUnite": 0.43625,
+              "achat": {
+                "qte": 8,
+                "label": "sac de 3 lb (≈ 8 oranges)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Pommes de terre Russet, sac de 10 lb",
+              "aubaine": "1,99 $",
+              "qte": 1,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.199,
               "achat": {
                 "qte": 10,
-                "label": "paquet de 540 g (≈ 10 tortillas)",
-                "estime": true
+                "label": "sac de 10 lb"
               }
             },
             {
-              "nom": "Salsa douce PC, 650 ml",
-              "aubaine": "3,50 $",
-              "qte": 0.5,
-              "unite": "pot",
-              "pas": 0.5,
-              "prixUnite": 3.5,
+              "nom": "Choux de Bruxelles, 454 g",
+              "aubaine": "2,49 $",
+              "qte": 227,
+              "unite": "g",
+              "pas": 50,
+              "prixUnite": 0.00548,
               "achat": {
-                "qte": 1,
-                "label": "pot de 650 ml"
+                "qte": 454,
+                "label": "sac de 454 g"
               }
             }
           ],
@@ -58,14 +70,566 @@
             ],
             [
               1,
-              "c. à thé de chili en poudre"
+              "c. à soupe de cassonade"
             ],
             [
-              0.5,
+              1,
+              "c. à thé de paprika"
+            ],
+            [
+              2,
+              "gousses d’ail"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Four à 220 °C. Couper 1 lb de pommes de terre en quartiers et 227 g de choux de Bruxelles en deux; enrober d’huile, sel et poivre sur une plaque.",
+            "Mélanger le zeste et le jus d’une orange avec la cassonade, le paprika et l’ail haché; enrober 1,25 lb de pilons et les déposer sur les légumes avec la 2e orange en rondelles.",
+            "Rôtir 35–40 min en retournant à mi-cuisson, jusqu’à 74 °C près de l’os.",
+            "Restes : le reste des pilons (≈ 1,75 lb) se congèle cru à plat en sac (3 mois); les choux restants servent au bœuf bistro; les pommes de terre se gardent 3 semaines au frais et au noir, les oranges en collation."
+          ]
+        },
+        {
+          "nom": "Chili express au bœuf, légumineuses et cheddar fondant",
+          "temps": "40 min",
+          "icone": "boeuf",
+          "proteines": 39,
+          "ingredients": [
+            {
+              "nom": "Bœuf haché maigre",
+              "aubaine": "4,97 $/lb (10,96 $/kg)",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 4.97,
+              "achat": {
+                "qte": 1,
+                "label": "barquette (≈ 1 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Légumineuses Unico, 540 ml",
+              "aubaine": "1,33 $",
+              "qte": 1,
+              "unite": "boîte",
+              "pas": 1,
+              "prixUnite": 1.33,
+              "achat": {
+                "qte": 1,
+                "label": "boîte de 540 ml"
+              }
+            },
+            {
+              "nom": "Tomates Unico, 796 ml",
+              "aubaine": "1,33 $",
+              "qte": 1,
+              "unite": "boîte",
+              "pas": 1,
+              "prixUnite": 1.33,
+              "achat": {
+                "qte": 1,
+                "label": "boîte de 796 ml"
+              }
+            },
+            {
+              "nom": "Pâte de tomate Unico, 156 ml",
+              "aubaine": "1,00 $",
+              "qte": 2,
+              "unite": "c. à soupe",
+              "pas": 1,
+              "prixUnite": 0.1,
+              "achat": {
+                "qte": 10,
+                "label": "boîte de 156 ml (≈ 10 c. à soupe)"
+              }
+            },
+            {
+              "nom": "Fromage râpé P’tit Québec, 320 g",
+              "aubaine": "4,97 $",
+              "qte": 50,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01553,
+              "achat": {
+                "qte": 320,
+                "label": "sac de 320 g"
+              }
+            }
+          ],
+          "gardeManger": [
+            [
+              1,
+              "oignon"
+            ],
+            [
+              2,
+              "gousses d’ail"
+            ],
+            [
+              1,
+              "c. à soupe de chili en poudre"
+            ],
+            [
+              1,
               "c. à thé de cumin"
             ],
             [
+              1,
+              "c. à thé d’huile"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Dorer 0,5 lb de bœuf haché dans l’huile avec l’oignon haché, en émiettant, jusqu’à 71 °C (plus de rose).",
+            "Ajouter l’ail, le chili, le cumin et 2 c. à soupe de pâte de tomate; cuire 1 min.",
+            "Ajouter les tomates et les légumineuses rincées; mijoter 20 min. Saler, poivrer, servir avec 50 g de fromage râpé.",
+            "Restes : le chili se congèle 3 mois en portions; la pâte de tomate restante se congèle à la cuillère sur une plaque, le fromage râpé se congèle tel quel."
+          ]
+        },
+        {
+          "nom": "Frittata pommes de terre et fromage, salade de concombres vinaigrée",
+          "temps": "30 min",
+          "icone": "vege",
+          "proteines": 25,
+          "ingredients": [
+            {
+              "nom": "Œufs blancs sans nom, 12",
+              "aubaine": "2,99 $",
+              "qte": 6,
+              "unite": "œuf",
+              "pas": 1,
+              "prixUnite": 0.24917,
+              "achat": {
+                "qte": 12,
+                "label": "douzaine"
+              }
+            },
+            {
+              "nom": "Pommes de terre Russet, sac de 10 lb",
+              "aubaine": "1,99 $",
+              "qte": 1,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.199,
+              "achat": {
+                "qte": 10,
+                "label": "sac de 10 lb"
+              }
+            },
+            {
+              "nom": "Fromage râpé P’tit Québec, 320 g",
+              "aubaine": "4,97 $",
+              "qte": 60,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01553,
+              "achat": {
+                "qte": 320,
+                "label": "sac de 320 g"
+              }
+            },
+            {
+              "nom": "Mini concombres, 6",
+              "aubaine": "1,99 $",
+              "qte": 3,
+              "unite": "concombre",
+              "pas": 1,
+              "prixUnite": 0.33167,
+              "achat": {
+                "qte": 6,
+                "label": "paquet de 6"
+              }
+            },
+            {
+              "nom": "Vinaigre blanc pur sans nom, 4 L",
+              "aubaine": "1,50 $",
+              "qte": 1,
+              "unite": "c. à soupe",
+              "pas": 1,
+              "prixUnite": 0.00556,
+              "achat": {
+                "qte": 270,
+                "label": "bidon de 4 L"
+              }
+            }
+          ],
+          "gardeManger": [
+            [
               0.5,
+              "oignon"
+            ],
+            [
+              1,
+              "c. à soupe de beurre"
+            ],
+            [
+              1,
+              "c. à thé de sucre"
+            ],
+            [
+              0.5,
+              "c. à thé de thym séché"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Couper 1 lb de pommes de terre en petits dés; les cuire 12 min à couvert dans le beurre avec l’oignon émincé, dans une poêle allant au four.",
+            "Battre 6 œufs avec le thym, sel et poivre; verser sur les pommes de terre, parsemer de 60 g de fromage et cuire 5 min à feu doux.",
+            "Finir 8–10 min au four à 190 °C, jusqu’à ce que le centre soit pris (71 °C). Trancher 3 mini concombres, assaisonner de vinaigre, sucre, sel et poivre.",
+            "Restes : la frittata se garde 3 jours au frigo et se mange froide en lunch; les œufs restants servent au déjeuner (4 semaines au frigo)."
+          ]
+        },
+        {
+          "nom": "Steaks hachés bistro, sauce crème à la tomate, purée de Russet et choux de Bruxelles caramélisés",
+          "temps": "50 min",
+          "icone": "boeuf",
+          "proteines": 34,
+          "ingredients": [
+            {
+              "nom": "Bœuf haché maigre",
+              "aubaine": "4,97 $/lb (10,96 $/kg)",
+              "qte": 0.75,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 4.97,
+              "achat": {
+                "qte": 1,
+                "label": "barquette (≈ 1 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Pommes de terre Russet, sac de 10 lb",
+              "aubaine": "1,99 $",
+              "qte": 1.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.199,
+              "achat": {
+                "qte": 10,
+                "label": "sac de 10 lb"
+              }
+            },
+            {
+              "nom": "Choux de Bruxelles, 454 g",
+              "aubaine": "2,49 $",
+              "qte": 227,
+              "unite": "g",
+              "pas": 50,
+              "prixUnite": 0.00548,
+              "achat": {
+                "qte": 454,
+                "label": "sac de 454 g"
+              }
+            },
+            {
+              "nom": "Bouillon Campbell’s, 900 ml",
+              "aubaine": "1,25 $",
+              "qte": 1,
+              "unite": "tasse",
+              "pas": 0.25,
+              "prixUnite": 0.33333,
+              "achat": {
+                "qte": 3.75,
+                "label": "carton de 900 ml"
+              }
+            },
+            {
+              "nom": "Pâte de tomate Unico, 156 ml",
+              "aubaine": "1,00 $",
+              "qte": 1,
+              "unite": "c. à soupe",
+              "pas": 1,
+              "prixUnite": 0.1,
+              "achat": {
+                "qte": 10,
+                "label": "boîte de 156 ml (≈ 10 c. à soupe)"
+              }
+            },
+            {
+              "nom": "Crème 35 % à cuisson, 473 ml",
+              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ le carton de 473 ml",
+              "qte": 125,
+              "unite": "ml",
+              "pas": 50,
+              "prixUnite": 0.00949,
+              "achat": {
+                "qte": 473,
+                "label": "carton de 473 ml",
+                "estime": true
+              },
+              "horsSpecial": true
+            },
+            {
+              "nom": "Persil frais",
+              "aubaine": "Hors spécial · prix régulier ≈ 1,99 $ la botte",
+              "qte": 0.5,
+              "unite": "botte",
+              "pas": 0.5,
+              "prixUnite": 1.99,
+              "achat": {
+                "qte": 1,
+                "label": "botte",
+                "estime": true
+              },
+              "horsSpecial": true
+            }
+          ],
+          "gardeManger": [
+            [
+              2,
+              "c. à soupe de beurre"
+            ],
+            [
+              1,
+              "oignon"
+            ],
+            [
+              1,
+              "gousse d’ail"
+            ],
+            [
+              1,
+              "c. à thé d’huile"
+            ],
+            [
+              0.5,
+              "c. à thé de thym séché"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Cuire 1,5 lb de pommes de terre pelées à l’eau salée 15 min; égoutter, écraser avec 1 c. à soupe de beurre et 3 c. à soupe de crème. Saisir les choux de Bruxelles coupés, face coupée en bas, dans l’huile 8 min jusqu’à bien dorés.",
+            "Façonner 0,75 lb de bœuf haché en 2 steaks épais, saler et poivrer; saisir 4 min par côté à feu vif jusqu’à 71 °C. Réserver.",
+            "Dans la même poêle, fondre l’oignon émincé et l’ail dans 1 c. à soupe de beurre, ajouter 1 c. à soupe de pâte de tomate et le thym, déglacer avec 1 tasse de bouillon, réduire de moitié, puis ajouter le reste de la crème et réduire jusqu’à nappante.",
+            "Remettre les steaks dans la sauce 1 min, finir de persil haché. Restes : bouillon ouvert 7 jours au frigo (ou congelé en cubes), crème 5 jours; le persil se congèle haché."
+          ],
+          "chef": true
+        }
+      ],
+      "speciaux": [
+        {
+          "rayon": "Fruits et légumes",
+          "items": [
+            [
+              "Choux de Bruxelles, 454 g",
+              "2,49 $"
+            ],
+            [
+              "Mini concombres, 6 unités",
+              "1,99 $"
+            ],
+            [
+              "Mûres, 170 g",
+              "1,99 $"
+            ],
+            [
+              "Oignons rouges, sac de 3 lb",
+              "2,49 $"
+            ],
+            [
+              "Oranges, sac de 3 lb",
+              "3,49 $"
+            ],
+            [
+              "Pommes de terre Russet, sac de 10 lb",
+              "1,99 $"
+            ],
+            [
+              "Prunes noires",
+              "1,99 $/lb (4,39 $/kg)"
+            ]
+          ]
+        },
+        {
+          "rayon": "Boucherie et poissonnerie",
+          "items": [
+            [
+              "Bœuf haché maigre",
+              "4,97 $/lb (10,96 $/kg)"
+            ],
+            [
+              "Pilons de poulet",
+              "2,44 $/lb (5,39 $/kg)"
+            ],
+            [
+              "Saucisses à cocktail Hygrade, 225 g (appli, samedi et dimanche seulement)",
+              "1,00 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Produits laitiers et fromages",
+          "items": [
+            [
+              "Fromage P’tit Québec, 400 g ou râpé 300/320 g",
+              "4,97 $"
+            ],
+            [
+              "Œufs blancs sans nom, 12",
+              "2,99 $"
+            ],
+            [
+              "Yogourt à boire Yop, 200 ml",
+              "0,88 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Surgelés",
+          "items": [
+            [
+              "Pizza Resto Pizz ou Mikes, 552–871 g",
+              "5,99 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Épicerie",
+          "items": [
+            [
+              "Bouillon Campbell’s, 250/900 ml",
+              "1,25 $"
+            ],
+            [
+              "Fèves Clark, 398 ml",
+              "1,00 $"
+            ],
+            [
+              "Légumineuses Unico, 540 ml",
+              "1,33 $"
+            ],
+            [
+              "Tomates Unico, 796 ml",
+              "1,33 $"
+            ],
+            [
+              "Pâte de tomate Unico, 156 ml",
+              "1,00 $"
+            ],
+            [
+              "Mélange à sauce St-Hubert ou Knorr, 17–57 g",
+              "1,00 $"
+            ],
+            [
+              "Sauce St-Hubert, 398 ml",
+              "1,25 $"
+            ],
+            [
+              "Pâté ou quiche St-Hubert, 550–800 g (appli, samedi et dimanche seulement)",
+              "4,95 $"
+            ],
+            [
+              "Vinaigre blanc pur sans nom, 4 L",
+              "1,50 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Collations et confiseries",
+          "items": [
+            [
+              "Biscuits Pattes d’ours, 168–210 g",
+              "2,50 $"
+            ],
+            [
+              "Chocolat Merci, 200 g",
+              "5,00 $"
+            ],
+            [
+              "Chocolat Pot of Gold, 243–245 g",
+              "5,00 $"
+            ],
+            [
+              "Petits gâteaux Vachon, 252–336 g",
+              "2,67 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Boissons",
+          "items": [
+            [
+              "Jus d’orange PC, 2,5 L (appli, jeudi et vendredi seulement)",
+              "4,75 $"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iga",
+      "nom": "IGA",
+      "recettes": [
+        {
+          "nom": "Poulet grillé au cumin, patates douces rôties et salsa d’avocat",
+          "temps": "40 min",
+          "icone": "poulet",
+          "proteines": 39,
+          "ingredients": [
+            {
+              "nom": "Poitrines de poulet frais désossées Exceldor",
+              "aubaine": "5,99 $/lb (13,21 $/kg)",
+              "qte": 0.75,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 5.99,
+              "achat": {
+                "qte": 2,
+                "label": "barquette (≈ 2 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Patates douces à chair orange",
+              "aubaine": "0,97 $/lb (2,14 $/kg)",
+              "qte": 1,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.97,
+              "achat": {
+                "qte": 0.5,
+                "label": "patate douce (≈ 0,5 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Avocats Hass, 5 unités",
+              "aubaine": "2,97 $ (Scène+)",
+              "qte": 1,
+              "unite": "avocat",
+              "pas": 0.5,
+              "prixUnite": 0.594,
+              "achat": {
+                "qte": 5,
+                "label": "sac de 5"
+              }
+            }
+          ],
+          "gardeManger": [
+            [
+              1.5,
+              "c. à soupe d’huile"
+            ],
+            [
+              1,
+              "c. à thé de cumin"
+            ],
+            [
+              1,
               "c. à thé de paprika"
             ],
             [
@@ -73,7 +637,7 @@
               "gousse d’ail"
             ],
             [
-              0.5,
+              0.25,
               "oignon"
             ],
             [
@@ -82,92 +646,77 @@
             ]
           ],
           "etapes": [
-            "Trancher 0,75 lb de poitrines en lanières; enrober d’huile, chili, cumin, paprika, ail haché, sel et poivre.",
-            "Saisir le poulet à feu vif 6–8 min avec l’oignon émincé, jusqu’à 74 °C au centre des plus gros morceaux.",
-            "Réchauffer 4 tortillas à sec dans la poêle 20 s par côté. Garnir de poulet et de salsa douce.",
-            "Restes : le reste du format club (≈ 1,75 lb) sert à la recette chef; sinon, emballer les poitrines une à une et congeler à plat (3 mois). La salsa ouverte se garde 2 semaines au frigo, les tortillas se congèlent."
+            "Four à 220 °C. Couper 1 lb de patates douces en cubes, enrober de 1 c. à soupe d’huile, paprika, sel et poivre; rôtir 25 min.",
+            "Frotter 0,75 lb de poitrines (2 petites) de cumin, ail haché, huile, sel et poivre; saisir 2 min par côté puis finir au four 12–15 min jusqu’à 74 °C.",
+            "Couper l’avocat en dés avec l’oignon haché finement, sel et poivre (et un trait de vinaigre si désiré).",
+            "Trancher le poulet, servir sur les patates douces avec la salsa. Restes : le reste des poitrines (≈ 1,25 lb) sert à la recette chef ou se congèle à plat (3 mois); avocats restants : les laisser mûrir à température ambiante puis au frigo."
           ]
         },
         {
-          "nom": "Pâtes aux crevettes, tomates sur vigne, basilic et feta",
+          "nom": "Pâtes au saumon fumé, fromage fondant et citron",
           "temps": "25 min",
-          "icone": "crevette",
-          "proteines": 50,
+          "icone": "poisson",
+          "proteines": 34,
           "ingredients": [
             {
-              "nom": "Crevettes crues ou cuites 36-55 Seaquest ou Marina del Rey, 300 g",
-              "aubaine": "5,88 $",
-              "qte": 1,
-              "unite": "sac",
-              "pas": 1,
-              "prixUnite": 5.88,
-              "achat": {
-                "qte": 1,
-                "label": "sac de 300 g"
-              }
-            },
-            {
-              "nom": "Pâtes Primo, 750 g",
-              "aubaine": "1,48 $",
+              "nom": "Pâtes Catelli, 454 g",
+              "aubaine": "1,25 $",
               "qte": 200,
               "unite": "g",
               "pas": 25,
-              "prixUnite": 0.001973,
+              "prixUnite": 0.00275,
               "achat": {
-                "qte": 750,
-                "label": "sac de 750 g"
+                "qte": 454,
+                "label": "boîte de 454 g"
               }
             },
             {
-              "nom": "Tomates sur vigne rouges",
-              "aubaine": "1,88 $/lb",
-              "qte": 0.75,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 1.88,
+              "nom": "Saumon Atlantique fumé surgelé, 300 g",
+              "aubaine": "10,99 $",
+              "qte": 150,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.03663,
               "achat": {
-                "qte": 1.25,
-                "label": "grappe (≈ 1,25 lb)",
-                "estime": true
+                "qte": 300,
+                "label": "paquet de 300 g"
               }
             },
             {
-              "nom": "Basilic frais PC, 28 g",
-              "aubaine": "1,75 $",
-              "qte": 0.5,
-              "unite": "barquette",
-              "pas": 0.5,
-              "prixUnite": 1.75,
-              "achat": {
-                "qte": 1,
-                "label": "barquette de 28 g"
-              }
-            },
-            {
-              "nom": "Fromage feta Tre Stelle, 375 g",
-              "aubaine": "7,00 $",
+              "nom": "Fromage râpé Compliments, 320 g",
+              "aubaine": "4,44 $ (Scène+)",
               "qte": 60,
               "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.018667,
+              "pas": 25,
+              "prixUnite": 0.01388,
               "achat": {
-                "qte": 375,
-                "label": "bloc de 375 g"
+                "qte": 320,
+                "label": "sac de 320 g"
               }
+            },
+            {
+              "nom": "Citron",
+              "aubaine": "Hors spécial · prix régulier ≈ 0,99 $ l’unité",
+              "qte": 0.5,
+              "unite": "citron",
+              "pas": 0.5,
+              "prixUnite": 0.99,
+              "achat": {
+                "qte": 1,
+                "label": "",
+                "estime": true
+              },
+              "horsSpecial": true
             }
           ],
           "gardeManger": [
             [
-              2,
-              "c. à soupe d’huile"
+              1,
+              "c. à soupe de beurre"
             ],
             [
-              2,
-              "gousses d’ail"
-            ],
-            [
-              0.25,
-              "c. à thé de flocons de chili"
+              1,
+              "gousse d’ail"
             ],
             [
               0,
@@ -175,162 +724,147 @@
             ]
           ],
           "etapes": [
-            "Décongeler les crevettes sous l’eau froide 10 min; éponger. Cuire 200 g de pâtes al dente; garder ½ tasse d’eau de cuisson.",
-            "Dans l’huile, faire revenir l’ail et le chili 30 s, ajouter 0,75 lb de tomates en quartiers et cuire 4 min jusqu’à ce qu’elles éclatent.",
-            "Ajouter les crevettes : crues, cuire 2–3 min jusqu’à ce qu’elles soient roses et opaques (63 °C); cuites, juste réchauffer 1 min. Ajouter les pâtes et un peu d’eau de cuisson.",
-            "Servir avec le basilic déchiré et 60 g de feta émiettée. Restes : le reste des pâtes se garde au sec; la feta se conserve 1 mois dans sa saumure, le reste du basilic dans un verre d’eau."
+            "Cuire 200 g de pâtes Catelli dans l’eau salée; réserver 1 tasse d’eau de cuisson.",
+            "Fondre l’ail dans le beurre, ajouter ½ tasse d’eau de cuisson et 60 g de fromage râpé; mélanger jusqu’à sauce lisse.",
+            "Ajouter les pâtes, le zeste et le jus d’½ citron, puis 150 g de saumon fumé en lanières hors du feu (il est déjà prêt à manger). Poivrer.",
+            "Restes : le reste du saumon (150 g) se recongèle bien emballé (2 mois) ou se garde 3 jours au frigo pour des bagels; pâtes sèches et fromage râpé (congelable) se conservent."
           ]
         },
         {
-          "nom": "Côtelettes de porc au paprika, patates douces rôties et brocoli",
-          "temps": "40 min",
-          "icone": "porc",
-          "proteines": 36,
+          "nom": "Bifteck de haut de surlonge, sauce St-Hubert et patates douces écrasées",
+          "temps": "35 min",
+          "icone": "boeuf",
+          "proteines": 37,
           "ingredients": [
             {
-              "nom": "Côtelettes de longe de porc, format club",
-              "aubaine": "2,98 $/lb (6,57 $/kg)",
-              "qte": 1,
+              "nom": "Bifteck de haut de surlonge",
+              "aubaine": "9,88 $/lb (21,78 $/kg)",
+              "qte": 0.75,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 2.98,
-              "achat": {
-                "qte": 3,
-                "label": "format club (≈ 3 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Patates douces",
-              "aubaine": "0,88 $/lb (1,94 $/kg)",
-              "qte": 1,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 0.88,
+              "prixUnite": 9.88,
               "achat": {
                 "qte": 1,
-                "label": "≈ 2 patates (1 lb)",
+                "label": "barquette (≈ 1 lb)",
                 "estime": true
               }
             },
             {
-              "nom": "Couronne de brocoli",
-              "aubaine": "1,48 $",
+              "nom": "Patates douces à chair orange",
+              "aubaine": "0,97 $/lb (2,14 $/kg)",
               "qte": 1,
-              "unite": "couronne",
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.97,
+              "achat": {
+                "qte": 0.5,
+                "label": "patate douce (≈ 0,5 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Sauce St-Hubert, 398 ml",
+              "aubaine": "1,25 $",
+              "qte": 0.5,
+              "unite": "boîte",
               "pas": 0.5,
-              "prixUnite": 1.48,
+              "prixUnite": 1.25,
               "achat": {
                 "qte": 1,
-                "label": "couronne"
+                "label": "boîte de 398 ml"
               }
             }
           ],
           "gardeManger": [
             [
-              2,
-              "c. à soupe d’huile"
+              1,
+              "c. à soupe de beurre"
             ],
             [
               1,
-              "c. à thé de paprika"
+              "c. à thé d’huile"
             ],
             [
               0.5,
               "c. à thé de thym séché"
             ],
             [
-              1,
-              "c. à soupe de beurre"
-            ],
-            [
               0,
               "sel et poivre"
             ]
           ],
           "etapes": [
-            "Four à 220 °C. Couper 1 lb de patates douces en quartiers, enrober d’huile, sel et paprika; rôtir 25 min en retournant à mi-cuisson.",
-            "Assaisonner 1 lb de côtelettes (≈ 2–3) de paprika, thym, sel et poivre. Saisir 3–4 min par côté dans l’huile, jusqu’à 71 °C au centre; laisser reposer 3 min.",
-            "Cuire le brocoli en fleurons 3 min à la vapeur ou dans la poêle des côtelettes avec le beurre et 2 c. à soupe d’eau.",
-            "Restes : congeler le reste des côtelettes (≈ 2 lb) à plat, séparées par du papier ciré (3 mois); décongeler au frigo la veille."
+            "Cuire 1 lb de patates douces en cubes à l’eau salée 12 min; écraser avec le beurre, sel et poivre.",
+            "Tempérer 0,75 lb de bifteck 15 min, assécher, saler, poivrer, thym. Saisir dans l’huile très chaude 3–4 min par côté jusqu’à 57 °C (mi-saignant) ou 71 °C (bien cuit). Reposer 5 min.",
+            "Réchauffer ½ boîte de sauce St-Hubert avec le jus de la poêle.",
+            "Trancher contre le grain et napper. Restes : la sauce restante se congèle 3 mois; le bifteck cuit restant se garde 3 jours (sandwich ou salade)."
           ]
         },
         {
-          "nom": "Poitrines farcies feta-basilic, sauce crème aux tomates et grelots rôtis",
-          "temps": "50 min",
+          "nom": "Suprêmes de poulet poêlés, sauce crémeuse aux canneberges et échalote, purée de patates douces",
+          "temps": "45 min",
           "icone": "poulet",
-          "proteines": 53,
-          "chef": true,
+          "proteines": 39,
           "ingredients": [
             {
-              "nom": "Poitrines de poulet désossées sans peau, format club",
-              "aubaine": "4,98 $/lb (10,98 $/kg)",
-              "qte": 0.9,
+              "nom": "Poitrines de poulet frais désossées Exceldor",
+              "aubaine": "5,99 $/lb (13,21 $/kg)",
+              "qte": 0.75,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 4.98,
+              "prixUnite": 5.99,
               "achat": {
-                "qte": 2.5,
-                "label": "format club (≈ 2,5 lb)",
+                "qte": 2,
+                "label": "barquette (≈ 2 lb)",
                 "estime": true
               }
             },
             {
-              "nom": "Fromage feta Tre Stelle, 375 g",
-              "aubaine": "7,00 $",
-              "qte": 50,
+              "nom": "Canneberges fraîches, 340 g",
+              "aubaine": "1,92 $ (Scène+)",
+              "qte": 100,
               "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.018667,
+              "pas": 25,
+              "prixUnite": 0.00565,
               "achat": {
-                "qte": 375,
-                "label": "bloc de 375 g"
+                "qte": 340,
+                "label": "sac de 340 g"
               }
             },
             {
-              "nom": "Basilic frais PC, 28 g",
-              "aubaine": "1,75 $",
-              "qte": 0.5,
-              "unite": "barquette",
-              "pas": 0.5,
-              "prixUnite": 1.75,
-              "achat": {
-                "qte": 1,
-                "label": "barquette de 28 g"
-              }
-            },
-            {
-              "nom": "Tomates sur vigne rouges",
-              "aubaine": "1,88 $/lb",
-              "qte": 0.5,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 1.88,
-              "achat": {
-                "qte": 1.25,
-                "label": "grappe (≈ 1,25 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Pommes de terre Little Gems PC, 3 lb",
-              "aubaine": "5,88 $ (poireaux ou pommes de terre Little Gems)",
+              "nom": "Patates douces à chair orange",
+              "aubaine": "0,97 $/lb (2,14 $/kg)",
               "qte": 1,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 1.96,
+              "prixUnite": 0.97,
               "achat": {
-                "qte": 3,
-                "label": "sac de 3 lb"
+                "qte": 0.5,
+                "label": "patate douce (≈ 0,5 lb)",
+                "estime": true
               }
             },
             {
-              "nom": "Crème 35 % à cuisson",
-              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ 473 ml",
-              "qte": 125,
+              "nom": "Échalote française",
+              "aubaine": "Hors spécial · prix régulier ≈ 0,50 $ l’unité",
+              "qte": 1,
+              "unite": "échalote",
+              "pas": 0.5,
+              "prixUnite": 0.5,
+              "achat": {
+                "qte": 1,
+                "label": "",
+                "estime": true
+              },
+              "horsSpecial": true
+            },
+            {
+              "nom": "Crème 35 % à cuisson, 473 ml",
+              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ le carton de 473 ml",
+              "qte": 100,
               "unite": "ml",
-              "pas": 25,
-              "prixUnite": 0.009493,
+              "pas": 50,
+              "prixUnite": 0.00949,
               "achat": {
                 "qte": 473,
                 "label": "carton de 473 ml",
@@ -342,23 +876,19 @@
           "gardeManger": [
             [
               2,
-              "c. à soupe d’huile"
-            ],
-            [
-              1,
               "c. à soupe de beurre"
             ],
             [
               1,
-              "gousse d’ail"
+              "c. à soupe de cassonade"
             ],
             [
               0.5,
-              "oignon"
+              "c. à thé de thym séché"
             ],
             [
-              0.5,
-              "c. à thé de paprika"
+              1,
+              "c. à thé d’huile"
             ],
             [
               0,
@@ -366,11 +896,12 @@
             ]
           ],
           "etapes": [
-            "Four à 200 °C. Couper 1 lb de grelots en deux, enrober d’huile, sel et paprika; rôtir 30 min.",
-            "Entailler 2 poitrines (≈ 0,9 lb) en pochette; farcir de 50 g de feta et de feuilles de basilic, fermer avec un cure-dent. Saisir 3 min par côté dans l’huile, puis finir au four 15–18 min jusqu’à 74 °C au centre.",
-            "Sauce : dans la poêle, fondre le beurre, faire revenir l’oignon haché et l’ail 2 min, ajouter 0,5 lb de tomates en dés, cuire 4 min, puis 125 ml de crème; réduire 3 min, saler, poivrer et finir avec du basilic ciselé.",
-            "Trancher les poitrines, napper de sauce et servir avec les grelots. Restes : la crème se garde 5 jours ouverte (idéale dans des pâtes); les grelots crus se gardent 2 semaines au frais et au noir."
-          ]
+            "Cuire 1 lb de patates douces à l’eau salée 12 min; réduire en purée avec 1 c. à soupe de beurre et 2 c. à soupe de crème.",
+            "Ouvrir 0,75 lb de poitrines en portefeuille pour une épaisseur égale; saler, poivrer, saisir dans l’huile 5–6 min par côté jusqu’à 74 °C. Réserver sous papier.",
+            "Dans la même poêle, fondre l’échalote ciselée dans 1 c. à soupe de beurre, ajouter 100 g de canneberges, la cassonade, le thym et ¼ tasse d’eau; cuire jusqu’à ce qu’elles éclatent, puis ajouter le reste de la crème et réduire 2 min.",
+            "Napper le poulet tranché, servir sur la purée. Restes : les canneberges restantes se congèlent telles quelles dans le sac (1 an); crème ouverte 5 jours au frigo."
+          ],
+          "chef": true
         }
       ],
       "speciaux": [
@@ -378,40 +909,20 @@
           "rayon": "Fruits et légumes",
           "items": [
             [
-              "Framboises, 170 g",
-              "1,98 $"
+              "Avocats Hass, 5 unités (Scène+)",
+              "2,97 $"
             ],
             [
-              "Pommes Cortland, Empire ou McIntosh Délices du marché, 4 lb",
-              "3,48 $"
+              "Canneberges, 340 g (Scène+)",
+              "1,92 $"
             ],
             [
-              "Bananes plantains ou patates douces",
-              "0,88 $/lb (1,94 $/kg)"
+              "Mûres, 170 g (Scène+)",
+              "1,92 $"
             ],
             [
-              "Couronne de brocoli",
-              "1,48 $"
-            ],
-            [
-              "Carottes ou oignons jaunes Délices du marché, 3 lb",
-              "2,48 $"
-            ],
-            [
-              "Tomates sur vigne rouges",
-              "1,88 $/lb"
-            ],
-            [
-              "Laitue iceberg",
-              "2,98 $"
-            ],
-            [
-              "Poireaux ou pommes de terre Little Gems PC, 3 lb",
-              "5,88 $"
-            ],
-            [
-              "Basilic frais PC, 28 g",
-              "1,75 $"
+              "Patates douces à chair orange",
+              "0,97 $/lb (2,14 $/kg)"
             ]
           ]
         },
@@ -419,24 +930,16 @@
           "rayon": "Boucherie et poissonnerie",
           "items": [
             [
-              "Poitrines de poulet désossées sans peau, format club",
-              "4,98 $/lb"
+              "Bifteck ou rôti de haut de surlonge",
+              "9,88 $/lb (21,78 $/kg)"
             ],
             [
-              "Côtelettes de longe de porc, format club",
-              "2,98 $/lb"
+              "Épaule de porc fumée",
+              "2,99 $/lb (6,59 $/kg)"
             ],
             [
-              "Ailes de poulet séparées Simplement bon PC",
-              "6,88 $/lb"
-            ],
-            [
-              "Brochettes de souvlaki Marcangelo, 480 g",
-              "10,00 $"
-            ],
-            [
-              "Viande de chèvre à ragoût non désossée Diamond Valley, 1 kg",
-              "20,99 $"
+              "Poitrines de poulet frais désossées Exceldor",
+              "5,99 $/lb (13,21 $/kg)"
             ]
           ]
         },
@@ -444,36 +947,12 @@
           "rayon": "Produits laitiers et fromages",
           "items": [
             [
-              "Fromage feta Tre Stelle, 375 g (ou duo 240/280 g)",
-              "7,00 $"
+              "Fromage Compliments, 400 g ou râpé 226/320 g (Scène+)",
+              "4,44 $"
             ],
             [
-              "Fromage style grec feta Tre Stelle, 850 g",
-              "15,00 $"
-            ],
-            [
-              "Fromage râpé ou en barres PC, ou Mozzarellissima Saputo, 500 g",
+              "Margarine Becel, 637/800 g (Scène+)",
               "5,88 $"
-            ],
-            [
-              "Brie Alexis de Portneuf, fondue parmesan Royal ou ricotta Tre Stelle, 125 g",
-              "3,88 $"
-            ],
-            [
-              "Fondue suisse ou fromage PC, brie ou camembert Alexis de Portneuf, 400 g",
-              "9,88 $"
-            ],
-            [
-              "Fromage fondu extra cheddar ou Cheez Whiz Kraft, 450 g",
-              "3,99 $"
-            ],
-            [
-              "Tartinade La Vache qui rit ou fromage à la crème Kiri, 133 g",
-              "3,00 $"
-            ],
-            [
-              "Crème à café 10 % ou lait au chocolat Nutrilait, 1 L",
-              "3,88 $"
             ]
           ]
         },
@@ -481,20 +960,12 @@
           "rayon": "Surgelés",
           "items": [
             [
-              "Crevettes crues ou cuites 36-55/lb, pétoncles de baie Seaquest ou viande de crevette Marina del Rey, 300 g",
-              "5,88 $"
+              "Produits de porc et poulet surgelés St-Hubert, sélectionnés",
+              "9,99 $"
             ],
             [
-              "Poêlée Selecte High Liner, sole poivre et citron, 540 g",
-              "10,88 $"
-            ],
-            [
-              "Poulet pané Flamingo (languettes, pépites, burgers ou popcorn), 680 g",
-              "6,88 $"
-            ],
-            [
-              "Frites ou pizzas pochettes McCain, 650 g",
-              "2,88 $"
+              "Saumon Atlantique fumé surgelé, 300 g",
+              "10,99 $"
             ]
           ]
         },
@@ -502,128 +973,111 @@
           "rayon": "Épicerie",
           "items": [
             [
-              "Pâtes Primo, 750 g",
-              "1,48 $"
+              "Pâtes Catelli, 325/454 g",
+              "1,25 $"
             ],
             [
-              "Spaghetti Protéines+ Catelli, 340 g",
-              "3,00 $"
+              "Sauce, mélange à sauce ou assaisonnement St-Hubert, 398 ml ou 21/57 g",
+              "1,25 $"
             ],
             [
-              "Macaroni et fromage Kraft original, 1 kg",
-              "5,50 $"
+              "Soupe Habitant, 796 ml (Scène+)",
+              "1,99 $"
             ],
             [
-              "Soupe prête à servir Campbell’s ou Habitant, 796 ml",
-              "1,48 $"
+              "Soupe, chaudrée ou potage St-Hubert, 540 ml (Scène+)",
+              "1,99 $"
             ],
             [
-              "Crème de poulet condensée Campbell’s, 284 ml",
-              "1,39 $"
+              "Céréales Quaker, General Mills ou Post, sélectionnées",
+              "3,33 $"
             ],
             [
-              "Salsa douce PC, 650 ml",
-              "3,50 $"
+              "Gruau Quaker instantané, 232/344 g",
+              "2,99 $"
             ],
             [
-              "Vraie mayonnaise ou trempette Hellmann’s, 445 ml",
-              "3,88 $"
+              "Huile d’olive Gallo, 1 L (appli, du 10 au 12 déc. seulement)",
+              "6,77 $"
             ],
             [
-              "Sauce Cordon Bleu ou Esta, 284 ml",
-              "1,48 $"
-            ],
-            [
-              "Trempette ou hummus Fontaine Santé, 250 g",
-              "2,88 $"
-            ],
-            [
-              "Pois cajans secs Grace, 540 ml",
-              "1,79 $"
-            ],
-            [
-              "Huile végétale Unico, 3 L",
-              "8,88 $"
+              "Café Tim Hortons moulu ou en grains, 640–907 g, ou 30 K-Cup",
+              "22,86 $"
             ]
           ]
         },
         {
-          "rayon": "Boulangerie",
+          "rayon": "Collations et confiseries",
           "items": [
             [
-              "Tortillas Mejicano 10 po, 540 g",
-              "3,88 $"
+              "Croustilles Lay’s, 177/235 g",
+              "2,77 $"
             ],
             [
-              "Pains naan traditionnels PC, format club, 400 g",
-              "5,50 $"
-            ],
-            [
-              "Croissants Dumas, 500 g",
-              "5,00 $"
-            ]
-          ]
-        },
-        {
-          "rayon": "Collations et chocolat",
-          "items": [
-            [
-              "Craquelins Goldfish cheddar, 200 g",
-              "1,88 $"
-            ],
-            [
-              "Chocolats Turtles, After Eight ou Quality Street, 150 g",
-              "4,98 $"
+              "Fondue au chocolat Chocolats Favoris",
+              "2 pour 12,99 $"
             ]
           ]
         }
       ]
     },
     {
-      "id": "iga",
-      "nom": "IGA",
+      "id": "metro",
+      "nom": "Metro",
       "recettes": [
         {
-          "nom": "Boulettes de porc glacées à l’érable et carottes rôties",
-          "temps": "35 min",
+          "nom": "Saucisses La Fernandière poêlées, courgettes et brocoli gratinés",
+          "temps": "30 min",
           "icone": "porc",
-          "proteines": 41,
+          "proteines": 31,
           "ingredients": [
             {
-              "nom": "Porc haché maigre",
-              "aubaine": "1,97 $/lb (4,34 $/kg) (Scène+)",
+              "nom": "Saucisses La Fernandière, 375 g",
+              "aubaine": "2 pour 7 $ (4,99 $ l’un)",
               "qte": 1,
+              "unite": "paquet",
+              "pas": 1,
+              "prixUnite": 3.5,
+              "achat": {
+                "qte": 2,
+                "label": "(vendus 2 pour 7 $)"
+              }
+            },
+            {
+              "nom": "Courgettes",
+              "aubaine": "1,44 $/lb (3,17 $/kg)",
+              "qte": 0.5,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 1.97,
+              "prixUnite": 1.44,
               "achat": {
-                "qte": 1,
-                "label": "barquette (≈ 1 lb)",
+                "qte": 0.5,
+                "label": "courgette (≈ 0,5 lb)",
                 "estime": true
               }
             },
             {
-              "nom": "Sirop d’érable Beaurivage ou Compliments, 540 ml",
-              "aubaine": "5,99 $ (Scène+)",
-              "qte": 3,
-              "unite": "c. à soupe",
-              "pas": 1,
-              "prixUnite": 0.166389,
+              "nom": "Couronne de brocoli",
+              "aubaine": "1,44 $",
+              "qte": 1,
+              "unite": "couronne",
+              "pas": 0.5,
+              "prixUnite": 1.44,
               "achat": {
-                "qte": 36,
-                "label": "bouteille de 540 ml (≈ 36 c. à soupe)"
+                "qte": 1,
+                "label": "couronne"
               }
             },
             {
-              "nom": "Carottes, sac de 10 lb",
-              "aubaine": "4 $",
-              "qte": 0.75,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 0.4,
+              "nom": "Fromage râpé Sélection, 320 g",
+              "aubaine": "4,44 $ (membre)",
+              "qte": 40,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01388,
               "achat": {
-                "qte": 10,
-                "label": "sac de 10 lb"
+                "qte": 320,
+                "label": "sac de 320 g"
               }
             }
           ],
@@ -638,11 +1092,93 @@
             ],
             [
               0.5,
+              "c. à thé d’origan"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Piquer les saucisses (1 paquet de 375 g) et les cuire à feu moyen 12–15 min en les tournant, jusqu’à 71 °C au centre.",
+            "Couper le brocoli en fleurons et 0,5 lb de courgette en demi-lunes; sauter 6–7 min dans l’huile avec l’ail et l’origan.",
+            "Parsemer les légumes de 40 g de fromage râpé, couvrir 1 min pour faire fondre. Saler, poivrer.",
+            "Restes : le 2e paquet de saucisses (vendu 2 pour 7 $) se congèle cru tel quel (2 mois) ou cuit (3 mois); le fromage râpé se congèle en sac."
+          ]
+        },
+        {
+          "nom": "Galettes de porc aux courgettes et fromage, salade Duo",
+          "temps": "35 min",
+          "icone": "porc",
+          "proteines": 39,
+          "ingredients": [
+            {
+              "nom": "Porc haché extra-maigre",
+              "aubaine": "2,99 $/lb (6,59 $/kg)",
+              "qte": 0.75,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 2.99,
+              "achat": {
+                "qte": 1,
+                "label": "barquette (≈ 1 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Courgettes",
+              "aubaine": "1,44 $/lb (3,17 $/kg)",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 1.44,
+              "achat": {
+                "qte": 0.5,
+                "label": "courgette (≈ 0,5 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Fromage râpé Sélection, 320 g",
+              "aubaine": "4,44 $ (membre)",
+              "qte": 40,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01388,
+              "achat": {
+                "qte": 320,
+                "label": "sac de 320 g"
+              }
+            },
+            {
+              "nom": "Laitue Duo Gen V",
+              "aubaine": "2,99 $",
+              "qte": 0.5,
+              "unite": "paquet",
+              "pas": 0.5,
+              "prixUnite": 2.99,
+              "achat": {
+                "qte": 1,
+                "label": "paquet"
+              }
+            }
+          ],
+          "gardeManger": [
+            [
+              1,
+              "c. à soupe d’huile"
+            ],
+            [
+              0.25,
               "oignon"
             ],
             [
-              0.5,
-              "c. à thé de thym séché"
+              1,
+              "gousse d’ail"
+            ],
+            [
+              1,
+              "c. à thé de paprika"
             ],
             [
               1,
@@ -654,260 +1190,58 @@
             ]
           ],
           "etapes": [
-            "Four à 200 °C. Couper 0,75 lb de carottes en bâtonnets, enrober d’huile, sel et 1 c. à soupe de sirop; rôtir 25 min.",
-            "Mélanger 1 lb de porc haché avec l’oignon râpé, l’ail, le thym, la farine, sel et poivre; former 12 boulettes.",
-            "Dorer les boulettes 6–8 min dans une poêle huilée, ajouter 2 c. à soupe de sirop et 2 c. à soupe d’eau; laquer 2–3 min jusqu’à 71 °C au centre.",
-            "Restes : le sac de carottes (≈ 9 lb) se garde 3–4 semaines au frigo dans un sac perforé; les boulettes cuites se congèlent 3 mois."
+            "Râper 0,5 lb de courgette, saler, laisser dégorger 5 min et presser fortement pour retirer l’eau.",
+            "Mélanger avec 0,75 lb de porc haché, 40 g de fromage, l’oignon râpé, l’ail, le paprika, la farine, sel et poivre; façonner 6 galettes.",
+            "Cuire dans l’huile à feu moyen 4–5 min par côté jusqu’à 71 °C. Servir sur ½ paquet de laitue Duo assaisonnée d’huile, sel et poivre.",
+            "Restes : le reste du porc haché (≈ 0,25 lb) se congèle à plat; les galettes cuites se congèlent 3 mois et se réchauffent au four."
           ]
         },
         {
-          "nom": "Hachis de veau aux poireaux sous purée de carottes gratinée au P’tit Québec",
-          "temps": "45 min",
-          "icone": "boeuf",
-          "proteines": 55,
-          "ingredients": [
-            {
-              "nom": "Veau haché maigre",
-              "aubaine": "4,87 $/lb (10,74 $/kg)",
-              "qte": 1,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 4.87,
-              "achat": {
-                "qte": 1,
-                "label": "barquette (≈ 1 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Poireaux du Québec",
-              "aubaine": "1,25 $ ch.",
-              "qte": 1,
-              "unite": "poireau",
-              "pas": 0.5,
-              "prixUnite": 1.25,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            },
-            {
-              "nom": "Carottes, sac de 10 lb",
-              "aubaine": "4 $",
-              "qte": 1.5,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 0.4,
-              "achat": {
-                "qte": 10,
-                "label": "sac de 10 lb"
-              }
-            },
-            {
-              "nom": "Soupe condensée Campbell’s, 284 ml",
-              "aubaine": "0,88 $ (Scène+)",
-              "qte": 1,
-              "unite": "boîte",
-              "pas": 1,
-              "prixUnite": 0.88,
-              "achat": {
-                "qte": 1,
-                "label": "boîte de 284 ml"
-              }
-            },
-            {
-              "nom": "Fromage râpé P’tit Québec, 300–320 g",
-              "aubaine": "4,97 $",
-              "qte": 80,
-              "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.015531,
-              "achat": {
-                "qte": 320,
-                "label": "sac de 320 g"
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              2,
-              "c. à soupe de beurre"
-            ],
-            [
-              1,
-              "c. à soupe d’huile"
-            ],
-            [
-              1,
-              "gousse d’ail"
-            ],
-            [
-              0.5,
-              "c. à thé de thym séché"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Cuire 1,5 lb de carottes en rondelles 15–18 min à l’eau salée; égoutter et réduire en purée avec le beurre, sel et poivre.",
-            "Pendant ce temps, faire revenir 1 poireau émincé dans l’huile 4 min, ajouter 1 lb de veau haché, l’ail et le thym; cuire en défaisant jusqu’à 71 °C (plus de rose).",
-            "Incorporer la soupe condensée (crème de champignons ou de poulet) non diluée. Verser dans un plat, couvrir de purée et de 80 g de fromage râpé.",
-            "Gratiner 10 min sous le gril. Restes : congeler le reste du fromage râpé dans son sac (3 mois); le hachis se congèle en portions."
-          ]
-        },
-        {
-          "nom": "Steaks d’épaule de porc au bacon, poireaux et pommes Cortland poêlées",
-          "temps": "40 min",
-          "icone": "porc",
-          "proteines": 39,
-          "ingredients": [
-            {
-              "nom": "Rôti d’épaule de porc frais",
-              "aubaine": "1,97 $/lb (4,34 $/kg) (Scène+)",
-              "qte": 1,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 1.97,
-              "achat": {
-                "qte": 3,
-                "label": "rôti entier (≈ 3 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Bacon tranché Mère Michel, 375 g",
-              "aubaine": "3,88 $ (Scène+)",
-              "qte": 2,
-              "unite": "tranche",
-              "pas": 1,
-              "prixUnite": 0.2425,
-              "achat": {
-                "qte": 16,
-                "label": "paquet de 375 g (≈ 16 tranches)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Poireaux du Québec",
-              "aubaine": "1,25 $ ch.",
-              "qte": 1,
-              "unite": "poireau",
-              "pas": 0.5,
-              "prixUnite": 1.25,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            },
-            {
-              "nom": "Pommes Cortland, sac de 8 lb",
-              "aubaine": "6 $",
-              "qte": 0.75,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 0.75,
-              "achat": {
-                "qte": 8,
-                "label": "sac de 8 lb"
-              },
-              "compte": {
-                "parUnite": 2.5,
-                "label": "pommes"
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              1,
-              "c. à soupe d’huile"
-            ],
-            [
-              1,
-              "c. à soupe de beurre"
-            ],
-            [
-              0.5,
-              "c. à thé de thym séché"
-            ],
-            [
-              1,
-              "c. à thé de cassonade"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Couper 1 lb d’épaule en tranches de 1 cm; saler, poivrer et frotter de thym. Cuire 2 tranches de bacon en morceaux; réserver, garder le gras.",
-            "Saisir les steaks dans le gras de bacon 3 min par côté, puis couvrir et cuire 10–12 min à feu doux avec 2 c. à soupe d’eau, jusqu’à 71 °C au centre.",
-            "Dans une autre poêle, fondre le beurre, cuire le poireau émincé 5 min, ajouter 2 pommes en quartiers et la cassonade; dorer 5 min. Ajouter le bacon.",
-            "Restes : couper le reste de l’épaule (≈ 2 lb) en cubes ou en tranches et congeler à plat (3 mois); le bacon ouvert se congèle en paquets de 4 tranches."
-          ]
-        },
-        {
-          "nom": "Crevettes au beurre d’ail, sauce crémeuse poireau-bacon et riz",
-          "temps": "35 min",
+          "nom": "Crevettes à l’ail, brocoli et courgettes sautés sur riz",
+          "temps": "25 min",
           "icone": "crevette",
-          "proteines": 38,
-          "chef": true,
+          "proteines": 33,
           "ingredients": [
             {
-              "nom": "Couronne de crevettes cuites surgelées Compliments, 737 g",
-              "aubaine": "15,99 $",
-              "qte": 300,
-              "unite": "g",
-              "pas": 50,
-              "prixUnite": 0.021696,
-              "achat": {
-                "qte": 737,
-                "label": "couronne de 737 g"
-              }
-            },
-            {
-              "nom": "Bacon tranché Mère Michel, 375 g",
-              "aubaine": "3,88 $ (Scène+)",
-              "qte": 2,
-              "unite": "tranche",
-              "pas": 1,
-              "prixUnite": 0.2425,
-              "achat": {
-                "qte": 16,
-                "label": "paquet de 375 g (≈ 16 tranches)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Poireaux du Québec",
-              "aubaine": "1,25 $ ch.",
+              "nom": "Couronne de crevettes blanches cuites Irrésistible, 312 g",
+              "aubaine": "6,97 $ (membre, jeu.–sam.)",
               "qte": 1,
-              "unite": "poireau",
-              "pas": 0.5,
-              "prixUnite": 1.25,
+              "unite": "couronne",
+              "pas": 1,
+              "prixUnite": 6.97,
               "achat": {
                 "qte": 1,
-                "label": ""
+                "label": "couronne de 312 g"
               }
             },
             {
-              "nom": "Crème 35 % à cuisson",
-              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ 473 ml",
-              "qte": 125,
-              "unite": "ml",
-              "pas": 25,
-              "prixUnite": 0.009493,
+              "nom": "Couronne de brocoli",
+              "aubaine": "1,44 $",
+              "qte": 1,
+              "unite": "couronne",
+              "pas": 0.5,
+              "prixUnite": 1.44,
               "achat": {
-                "qte": 473,
-                "label": "carton de 473 ml",
+                "qte": 1,
+                "label": "couronne"
+              }
+            },
+            {
+              "nom": "Courgettes",
+              "aubaine": "1,44 $/lb (3,17 $/kg)",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 1.44,
+              "achat": {
+                "qte": 0.5,
+                "label": "courgette (≈ 0,5 lb)",
                 "estime": true
-              },
-              "horsSpecial": true
+              }
             },
             {
               "nom": "Riz à grains longs",
-              "aubaine": "Hors spécial · prix régulier ≈ 5,99 $ sac de 2 kg",
+              "aubaine": "Hors spécial · prix régulier ≈ 5,99 $ le sac de 2 kg",
               "qte": 0.75,
               "unite": "tasse",
               "pas": 0.25,
@@ -922,16 +1256,20 @@
           ],
           "gardeManger": [
             [
-              2,
+              1,
               "c. à soupe de beurre"
             ],
             [
-              2,
+              1,
+              "c. à soupe d’huile"
+            ],
+            [
+              3,
               "gousses d’ail"
             ],
             [
               0.25,
-              "c. à thé de paprika"
+              "c. à thé de chili broyé"
             ],
             [
               0,
@@ -939,456 +1277,50 @@
             ]
           ],
           "etapes": [
-            "Décongeler 300 g de crevettes au frigo ou sous l’eau froide; éponger. Cuire 0,75 tasse de riz (1,5 tasse d’eau, 18 min).",
-            "Dorer 2 tranches de bacon en lardons; retirer. Dans le gras, cuire le poireau émincé 6 min à feu doux jusqu’à fondant.",
-            "Ajouter 125 ml de crème, réduire 3 min jusqu’à nappe, remettre le bacon. À part, faire mousser le beurre avec l’ail et le paprika, y sauter les crevettes 1–2 min, juste pour les réchauffer (déjà cuites).",
-            "Dresser le riz, la sauce et les crevettes au beurre d’ail. Restes : remettre le reste des crevettes au congélateur sans les décongeler (2 mois); la sauce cocktail se garde au frigo."
-          ]
-        }
-      ],
-      "speciaux": [
-        {
-          "rayon": "Fruits et légumes",
-          "items": [
-            [
-              "Carottes, sac de 10 lb",
-              "4 $"
-            ],
-            [
-              "Oignons, sac de 10 lb",
-              "4 $"
-            ],
-            [
-              "Clémentines, 1,8 kg",
-              "3,99 $ (Scène+)"
-            ],
-            [
-              "Framboises, 340 g",
-              "3,99 $ (Scène+)"
-            ],
-            [
-              "Pommes Cortland, sac de 8 lb",
-              "6 $"
-            ],
-            [
-              "Poireaux du Québec",
-              "1,25 $ ch."
-            ]
+            "Cuire ¾ tasse de riz dans 1 ½ tasse d’eau salée, 18 min à couvert. (Couronne de crevettes au prix membre jeudi à samedi seulement : l’acheter tôt dans la semaine.)",
+            "Décortiquer les crevettes de la couronne (garder la sauce cocktail pour une collation). Sauter le brocoli en fleurons et 0,5 lb de courgette dans l’huile 6 min.",
+            "Ajouter le beurre, l’ail et le chili, puis les crevettes (déjà cuites) juste 1–2 min pour les réchauffer à 63 °C sans les durcir.",
+            "Servir sur le riz. Restes : le riz cuit se garde 4 jours au frigo ou se congèle à plat; le reste du sac de riz se conserve au sec."
           ]
         },
         {
-          "rayon": "Boucherie et poissonnerie",
-          "items": [
-            [
-              "Porc haché maigre",
-              "1,97 $/lb (4,34 $/kg) (Scène+)"
-            ],
-            [
-              "Rôti d’épaule de porc frais",
-              "1,97 $/lb (4,34 $/kg) (Scène+)"
-            ],
-            [
-              "Veau haché maigre",
-              "4,87 $/lb (10,74 $/kg)"
-            ],
-            [
-              "Bacon tranché Mère Michel, 375 g",
-              "3,88 $ (Scène+)"
-            ],
-            [
-              "Couronne de crevettes cuites surgelées Compliments, 737 g",
-              "15,99 $"
-            ],
-            [
-              "Coquilles du pêcheur surgelées La Fisherie, 250 g",
-              "3,99 $"
-            ]
-          ]
-        },
-        {
-          "rayon": "Produits laitiers et fromages",
-          "items": [
-            [
-              "Fromage P’tit Québec, 400 g ou râpé 300–320 g",
-              "4,97 $"
-            ],
-            [
-              "Yogourt crémeux Iögo, duo 16 × 100 g",
-              "6,79 $ (Scène+)"
-            ]
-          ]
-        },
-        {
-          "rayon": "Surgelés",
-          "items": [
-            [
-              "Tourtière, gratin, pâté ou quiche St-Hubert",
-              "6,99 $"
-            ],
-            [
-              "Pizza Ristorante ou Casa Di Mama, 269–410 g",
-              "3,47 $"
-            ],
-            [
-              "Crème glacée Häagen-Dazs, 414–450 ml",
-              "4,94 $"
-            ],
-            [
-              "Friandises glacées Häagen-Dazs ou Iögo",
-              "4,94 $"
-            ],
-            [
-              "Yogourt glacé ou sorbet Iögo ou Del Monte, 946 ml",
-              "4,94 $"
-            ]
-          ]
-        },
-        {
-          "rayon": "Épicerie",
-          "items": [
-            [
-              "Sirop d’érable Beaurivage ou Compliments, 540 ml",
-              "5,99 $ (Scène+)"
-            ],
-            [
-              "Soupe condensée Campbell’s, 284 ml",
-              "0,88 $ (Scène+)"
-            ],
-            [
-              "Farine Robin Hood ou Five Roses, 10 kg",
-              "11,97 $"
-            ],
-            [
-              "Biscuits Christie, 224–303 g",
-              "2,99 $"
-            ],
-            [
-              "Chocolat Toblerone, 340 g (appli, 3 au 5 déc.)",
-              "4,99 $"
-            ],
-            [
-              "Ferrero Rocher (12–16) ou Lindt Lindor, 150 g (appli, 3 au 5 déc.)",
-              "4,99 $"
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "metro",
-      "nom": "Metro",
-      "recettes": [
-        {
-          "nom": "Filet de porc au paprika fumé, petites patates et choux de Bruxelles rôtis",
-          "temps": "40 min",
-          "icone": "porc",
-          "proteines": 37,
+          "nom": "Queues de langoustines saisies, beurre citronné à l’échalote et rubans de courgette",
+          "temps": "30 min",
+          "icone": "crevette",
+          "proteines": 30,
           "ingredients": [
             {
-              "nom": "Filets de porc frais",
-              "aubaine": "5,99 $/lb",
-              "qte": 0.75,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 5.99,
-              "achat": {
-                "qte": 1.25,
-                "label": "paquet (≈ 1,25 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Petites pommes de terre du Québec",
-              "aubaine": "0,99 $",
+              "nom": "Queues de langoustines Aqua Gems surgelées, 454 g",
+              "aubaine": "14,99 $",
               "qte": 1,
               "unite": "sac",
               "pas": 1,
-              "prixUnite": 0.99,
+              "prixUnite": 14.99,
               "achat": {
                 "qte": 1,
-                "label": "sac"
+                "label": "sac de 454 g"
               }
             },
             {
-              "nom": "Choux de Bruxelles",
-              "aubaine": "3,99 $/lb",
-              "qte": 0.5,
+              "nom": "Courgettes",
+              "aubaine": "1,44 $/lb (3,17 $/kg)",
+              "qte": 0.75,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 3.99,
+              "prixUnite": 1.44,
               "achat": {
                 "qte": 0.5,
-                "label": "≈ 0,5 lb en vrac",
+                "label": "courgette (≈ 0,5 lb)",
                 "estime": true
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              2,
-              "c. à soupe d’huile"
-            ],
-            [
-              1,
-              "c. à thé de paprika"
-            ],
-            [
-              0.5,
-              "c. à thé de thym séché"
-            ],
-            [
-              1,
-              "gousse d’ail"
-            ],
-            [
-              1,
-              "c. à soupe de beurre"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Four à 220 °C. Couper les petites patates et 0,5 lb de choux de Bruxelles en deux; enrober d’huile, sel et poivre; rôtir 25 min.",
-            "Frotter 0,75 lb de filet de porc de paprika, thym, ail, sel et poivre. Saisir 2 min de chaque côté dans une poêle allant au four.",
-            "Finir au four 12–15 min jusqu’à 71 °C au centre; ajouter le beurre et arroser. Laisser reposer 5 min et trancher.",
-            "Restes : le second filet (≈ 0,5 lb) se congèle entier, bien emballé (3 mois), ou se tranche en médaillons pour un sauté."
-          ]
-        },
-        {
-          "nom": "Linguines aux crevettes, pesto et brocoli",
-          "temps": "25 min",
-          "icone": "crevette",
-          "proteines": 47,
-          "ingredients": [
-            {
-              "nom": "Crevettes sauvages d’Argentine Irrésistible (jeu. au sam.)",
-              "aubaine": "5,99 $ (jeudi au samedi seulement)",
-              "qte": 1,
-              "unite": "sac",
-              "pas": 1,
-              "prixUnite": 5.99,
-              "achat": {
-                "qte": 1,
-                "label": "sac (≈ 340 g)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Pâtes alimentaires Catelli",
-              "aubaine": "1,67 $",
-              "qte": 200,
-              "unite": "g",
-              "pas": 25,
-              "prixUnite": 0.003711,
-              "achat": {
-                "qte": 450,
-                "label": "boîte (≈ 450 g)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Sauce pesto LeGrand",
-              "aubaine": "5,99 $",
-              "qte": 0.5,
-              "unite": "pot",
-              "pas": 0.5,
-              "prixUnite": 5.99,
-              "achat": {
-                "qte": 1,
-                "label": "pot"
-              }
-            },
-            {
-              "nom": "Brocoli",
-              "aubaine": "2,44 $",
-              "qte": 1,
-              "unite": "brocoli",
-              "pas": 0.5,
-              "prixUnite": 2.44,
-              "achat": {
-                "qte": 1,
-                "label": "brocoli entier"
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              1,
-              "c. à soupe d’huile"
-            ],
-            [
-              1,
-              "gousse d’ail"
-            ],
-            [
-              0.25,
-              "c. à thé de flocons de chili"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Acheter les crevettes du jeudi au samedi. Décongeler sous l’eau froide 10 min, décortiquer au besoin et éponger.",
-            "Cuire 200 g de pâtes; ajouter les fleurons de brocoli les 3 dernières minutes. Garder ½ tasse d’eau de cuisson.",
-            "Sauter les crevettes dans l’huile avec l’ail et le chili 2–3 min jusqu’à roses et opaques (63 °C). Ajouter pâtes, brocoli, ½ pot de pesto et un peu d’eau de cuisson.",
-            "Restes : le reste du pesto se congèle en glaçons (3 mois); le reste des pâtes se garde au sec."
-          ]
-        },
-        {
-          "nom": "Truite rôtie, grelots et sauce yogourt-concombre",
-          "temps": "30 min",
-          "icone": "poisson",
-          "proteines": 33,
-          "ingredients": [
-            {
-              "nom": "Truite Steelhead True North",
-              "aubaine": "2 pour 5,00 $",
-              "qte": 2,
-              "unite": "paquet",
-              "pas": 1,
-              "prixUnite": 2.5,
-              "achat": {
-                "qte": 2,
-                "label": "(vendues 2 pour 5,00 $)"
-              }
-            },
-            {
-              "nom": "Pommes de terre grelots The Little Potato Co.",
-              "aubaine": "3,99 $",
-              "qte": 1,
-              "unite": "sac",
-              "pas": 1,
-              "prixUnite": 3.99,
-              "achat": {
-                "qte": 1,
-                "label": "sac (≈ 1,5 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Yogourt Méditerranée Liberté",
-              "aubaine": "2,99 $",
-              "qte": 0.5,
-              "unite": "pot",
-              "pas": 0.5,
-              "prixUnite": 2.99,
-              "achat": {
-                "qte": 1,
-                "label": "pot"
-              }
-            },
-            {
-              "nom": "Mini concombres",
-              "aubaine": "3,99 $",
-              "qte": 2,
-              "unite": "concombre",
-              "pas": 1,
-              "prixUnite": 0.665,
-              "achat": {
-                "qte": 6,
-                "label": "paquet (≈ 6)",
-                "estime": true
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              2,
-              "c. à soupe d’huile"
-            ],
-            [
-              1,
-              "gousse d’ail"
-            ],
-            [
-              0.5,
-              "c. à thé de paprika"
-            ],
-            [
-              0.5,
-              "c. à thé d’origan"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Four à 220 °C. Couper les grelots en deux, enrober d’huile, sel et paprika; rôtir 20–25 min.",
-            "Déposer la truite sur une plaque, badigeonner d’huile, saler, poivrer et saupoudrer d’origan. Cuire 10–12 min jusqu’à 63 °C et chair qui s’effeuille.",
-            "Sauce : râper 1 mini concombre, presser l’excès d’eau, mélanger à ½ pot de yogourt, l’ail râpé, sel et poivre. Trancher l’autre concombre en salade.",
-            "Restes : la truite crue se congèle dans son emballage (2 mois); le reste du yogourt et des mini concombres sert en collation ou en tzatziki toute la semaine."
-          ]
-        },
-        {
-          "nom": "Bifteck de bas de palette saisi, sauce crème aux champignons et échalote, patates écrasées",
-          "temps": "45 min",
-          "icone": "boeuf",
-          "proteines": 36,
-          "chef": true,
-          "ingredients": [
-            {
-              "nom": "Bifteck de bas de palette désossé",
-              "aubaine": "8,99 $/lb",
-              "qte": 0.75,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 8.99,
-              "achat": {
-                "qte": 1,
-                "label": "bifteck (≈ 1 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Champignons blancs entiers bio Mieux-être",
-              "aubaine": "1,99 $",
-              "qte": 1,
-              "unite": "barquette",
-              "pas": 0.5,
-              "prixUnite": 1.99,
-              "achat": {
-                "qte": 1,
-                "label": "barquette (≈ 227 g)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Crème Québon Ultra’crème 35 %",
-              "aubaine": "3,99 $",
-              "qte": 125,
-              "unite": "ml",
-              "pas": 25,
-              "prixUnite": 0.008436,
-              "achat": {
-                "qte": 473,
-                "label": "carton (≈ 473 ml)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Petites pommes de terre du Québec",
-              "aubaine": "0,99 $",
-              "qte": 1,
-              "unite": "sac",
-              "pas": 1,
-              "prixUnite": 0.99,
-              "achat": {
-                "qte": 1,
-                "label": "sac"
               }
             },
             {
               "nom": "Échalote française",
-              "aubaine": "Hors spécial · prix régulier ≈ 0,60 $ ch.",
+              "aubaine": "Hors spécial · prix régulier ≈ 0,50 $ l’unité",
               "qte": 1,
               "unite": "échalote",
-              "pas": 1,
-              "prixUnite": 0.6,
+              "pas": 0.5,
+              "prixUnite": 0.5,
               "achat": {
                 "qte": 1,
                 "label": "",
@@ -1397,15 +1329,15 @@
               "horsSpecial": true
             },
             {
-              "nom": "Thym frais",
-              "aubaine": "Hors spécial · prix régulier ≈ 2,49 $ la barquette",
-              "qte": 0.5,
-              "unite": "barquette",
+              "nom": "Citron",
+              "aubaine": "Hors spécial · prix régulier ≈ 0,99 $ l’unité",
+              "qte": 1,
+              "unite": "citron",
               "pas": 0.5,
-              "prixUnite": 2.49,
+              "prixUnite": 0.99,
               "achat": {
                 "qte": 1,
-                "label": "barquette de 28 g",
+                "label": "",
                 "estime": true
               },
               "horsSpecial": true
@@ -1413,16 +1345,20 @@
           ],
           "gardeManger": [
             [
-              2,
+              3,
               "c. à soupe de beurre"
             ],
             [
-              1,
-              "c. à soupe d’huile"
+              2,
+              "gousses d’ail"
             ],
             [
               1,
-              "gousse d’ail"
+              "c. à thé d’huile"
+            ],
+            [
+              0.25,
+              "c. à thé de paprika"
             ],
             [
               0,
@@ -1430,11 +1366,12 @@
             ]
           ],
           "etapes": [
-            "Cuire les petites patates entières 15 min à l’eau salée; égoutter, écraser à la fourchette avec 1 c. à soupe de beurre et des feuilles de thym.",
-            "Tempérer le bifteck 15 min, saler et poivrer. Saisir à feu très vif dans l’huile 3–4 min par côté avec une branche de thym, jusqu’à 57 °C (mi-saignant) ou 71 °C (bien cuit). Reposer 5 min sous papier d’aluminium.",
-            "Dans la même poêle, fondre le beurre, dorer les champignons tranchés 5 min, ajouter l’échalote ciselée et l’ail 1 min, déglacer avec 2 c. à soupe d’eau, puis 125 ml de crème; réduire 3 min, ajouter le jus de repos, saler et poivrer.",
-            "Trancher finement le bifteck contre le grain, napper de sauce et servir avec les patates. Restes : le reste de la crème garde 5 jours ouverte; congeler le reste du bifteck cru à plat (3 mois)."
-          ]
+            "Décongeler 454 g de queues de langoustines au frigo la veille. Les ouvrir en papillon (ciseaux sur le dessus), retirer la veine, assécher.",
+            "Tailler 0,75 lb de courgettes en rubans à l’éplucheur; sauter 2 min dans l’huile, saler, réserver.",
+            "Saisir les langoustines côté chair dans 1 c. à soupe de beurre très chaud 2 min, retourner 1–2 min jusqu’à 63 °C et chair opaque. Réserver.",
+            "Fondre l’échalote ciselée et l’ail dans le reste du beurre, ajouter le zeste et le jus du citron et le paprika, monter hors du feu; napper les langoustines sur les rubans. Restes : les langoustines cuites se gardent 2 jours au frigo (salade); ne pas recongeler une fois décongelées."
+          ],
+          "chef": true
         }
       ],
       "speciaux": [
@@ -1442,67 +1379,19 @@
           "rayon": "Fruits et légumes",
           "items": [
             [
-              "Petites pommes de terre du Québec",
-              "0,99 $"
+              "Courgettes",
+              "1,44 $/lb (3,17 $/kg)"
             ],
             [
-              "Radis en feuilles du Québec",
-              "0,99 $"
+              "Couronne de brocoli",
+              "1,44 $"
             ],
             [
-              "Framboises ou mûres",
-              "1,99 $ (membre)"
+              "Gros raisins verts ou noirs",
+              "2,88 $/lb (6,35 $/kg)"
             ],
             [
-              "Brocoli",
-              "2,44 $"
-            ],
-            [
-              "Chou vert moyen",
-              "0,98 $/lb"
-            ],
-            [
-              "Champignons blancs entiers bio Mieux-être",
-              "1,99 $"
-            ],
-            [
-              "Oignons jaunes du Québec",
-              "3,68 $"
-            ],
-            [
-              "Oignons espagnols du Québec",
-              "1,49 $/lb"
-            ],
-            [
-              "Betteraves bio du Québec",
-              "2,99 $"
-            ],
-            [
-              "Poireaux en rondelles",
-              "2,99 $"
-            ],
-            [
-              "Choux de Bruxelles",
-              "3,99 $/lb"
-            ],
-            [
-              "Mini concombres",
-              "3,99 $"
-            ],
-            [
-              "Tomates rouges de serre du Québec",
-              "3,99 $/lb"
-            ],
-            [
-              "Pommes de terre du Québec",
-              "4,98 $"
-            ],
-            [
-              "Pommes de terre grelots The Little Potato Co.",
-              "3,99 $"
-            ],
-            [
-              "Pommes de terre surgelées McCain",
+              "Laitue Duo Gen V",
               "2,99 $"
             ]
           ]
@@ -1511,60 +1400,24 @@
           "rayon": "Boucherie et poissonnerie",
           "items": [
             [
-              "Truite Steelhead True North",
-              "2 pour 5,00 $"
+              "Porc haché extra-maigre",
+              "2,99 $/lb (6,59 $/kg)"
             ],
             [
-              "Crevettes sauvages d’Argentine Irrésistible (jeudi au samedi)",
-              "5,99 $"
+              "Saucisses La Fernandière, 375 g",
+              "2 pour 7 $ ou 4,99 $ l’un"
             ],
             [
-              "Filet de saumon coho",
-              "8,99 $/lb"
+              "Filet de bœuf entier sous-vide",
+              "16,99 $/lb (37,46 $/kg)"
             ],
             [
-              "Filets de tilapia frais",
-              "10,99 $/lb"
-            ],
-            [
-              "Bifteck de bas de palette désossé",
-              "8,99 $/lb"
-            ],
-            [
-              "Rôti de bas de palette désossé",
-              "6,99 $/lb"
-            ],
-            [
-              "Filets de porc frais",
-              "5,99 $/lb"
-            ],
-            [
-              "Côtelettes de porc frais",
-              "4,99 $/lb"
-            ],
-            [
-              "Côtes de flanc de porc frais",
-              "3,99 $/lb"
-            ],
-            [
-              "Tiers de flanc de porc désossé Olymel",
-              "5,49 $/lb"
-            ],
-            [
-              "Poulet crapaudine Irrésistible",
-              "5,49 $/lb"
-            ],
-            [
-              "Poitrines de poulet désossées bio Mieux-être",
-              "14,99 $/lb"
-            ],
-            [
-              "Escalope de cuisseau de veau de lait",
+              "Rôti de filet mignon",
               "19,99 $/lb"
             ],
             [
-              "Dindon Butterball ou Irrésistible",
-              "2,49 $/lb"
+              "Couronne de crevettes blanches du Pacifique Irrésistible, 312 g (membre, jeudi au samedi)",
+              "6,97 $"
             ]
           ]
         },
@@ -1572,31 +1425,37 @@
           "rayon": "Produits laitiers et fromages",
           "items": [
             [
-              "Fromage à la crème Philadelphia",
-              "3,97 $"
+              "Fromage Sélection 375–400 g, tranché 210–230 g ou râpé 320 g (membre)",
+              "4,44 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Prêt-à-manger",
+          "items": [
+            [
+              "Tourtière Plaisirs Gastronomiques, pâté au poulet ou gratin, 715–850 g (membre)",
+              "5,97 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Surgelés",
+          "items": [
+            [
+              "Queues de langoustines Aqua Gems surgelées, 454 g",
+              "14,99 $"
             ],
             [
-              "Crème Québon Ultra’crème ou Sealtest",
+              "Fruits surgelés Irrésistible, 400–600 g",
               "3,99 $"
             ],
             [
-              "Yogourt Méditerranée Liberté",
-              "2,99 $"
+              "Pizza Mikes, 777/871 g",
+              "5,99 $"
             ],
             [
-              "Beurre Selection",
-              "4,44 $"
-            ],
-            [
-              "Lait au chocolat Québon, Beatrice ou Sealtest",
-              "2,99 $"
-            ],
-            [
-              "Fromages fins et charcuteries du Québec",
-              "3 pour 18,00 $"
-            ],
-            [
-              "Yogourt avec fruits et granola",
+              "Friandises glacées Irrésistible, sélectionnées (membre)",
               "3,99 $"
             ]
           ]
@@ -1605,90 +1464,33 @@
           "rayon": "Épicerie",
           "items": [
             [
-              "Sauce pour pâtes Classico",
-              "2,97 $"
+              "Beurre d’arachide Kraft, 750 g/1 kg",
+              "5,97 $"
             ],
             [
-              "Pâtes alimentaires Catelli",
-              "1,67 $"
+              "Café moulu Maxwell House, 631–900 g",
+              "15,97 $"
             ],
             [
-              "Pâtes alimentaires Barilla",
-              "3,99 $"
+              "Capsules de café Irrésistible, 72 un. (membre, jeudi au samedi)",
+              "19,99 $"
             ],
             [
-              "Vermicelle de riz Lucky Koi",
+              "Craquelins Dare 125–225 g ou Cheez-It 191–200 g",
               "1,99 $"
-            ],
-            [
-              "Ensemble mexicain Old El Paso",
-              "3,77 $"
-            ],
-            [
-              "Sauce pesto LeGrand",
-              "5,99 $"
-            ],
-            [
-              "Légumineuses Cedar",
-              "1,99 $"
-            ],
-            [
-              "Bouillon concentré Selection",
-              "5,49 $"
-            ],
-            [
-              "Bouillon à fondue Fondussimo",
-              "3,99 $"
-            ],
-            [
-              "Croûtes à tarte Tenderflake",
-              "3,49 $"
-            ],
-            [
-              "Huile d’olive Gallo",
-              "9,99 $"
-            ],
-            [
-              "Huile de canola Selection",
-              "5,99 $"
-            ],
-            [
-              "Épices El-Ma-Mia",
-              "4,49 $"
-            ],
-            [
-              "Pâté Plaisirs Gastronomiques",
-              "5,99 $"
-            ],
-            [
-              "Café en grains bio Kicking Horse",
-              "16,99 $"
             ]
           ]
         },
         {
-          "rayon": "Boulangerie",
+          "rayon": "Collations et boissons",
           "items": [
             [
-              "Pita",
+              "Biscuits Whippet ou Maxi Fruit, 200/285 g",
               "1,99 $"
             ],
             [
-              "Pains à hot-dog ou à hamburger Selection",
-              "2,99 $"
-            ],
-            [
-              "Pain ciabatta",
-              "3,99 $"
-            ]
-          ]
-        },
-        {
-          "rayon": "Surgelés",
-          "items": [
-            [
-              "Pizza lève-au-four Giuseppe",
-              "3,97 $"
+              "Pepsi ou Coke mini, 6 × 222 ml",
+              "3,33 $"
             ]
           ]
         }
@@ -1699,315 +1501,47 @@
       "nom": "Super C",
       "recettes": [
         {
-          "nom": "Cuisses de poulet rôties au citron et légumes au four",
-          "temps": "55 min",
+          "nom": "Poulet poêlé aux champignons et carottes glacées",
+          "temps": "35 min",
           "icone": "poulet",
-          "proteines": 47,
+          "proteines": 39,
           "ingredients": [
             {
-              "nom": "Cuisses de poulet frais",
-              "aubaine": "1,95 $/lb (4,30 $/kg)",
-              "qte": 1.5,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 1.95,
-              "achat": {
-                "qte": 3,
-                "label": "barquette (≈ 3 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Citrons",
-              "aubaine": "0,69 $ ch.",
-              "qte": 1,
-              "unite": "citron",
-              "pas": 0.5,
-              "prixUnite": 0.69,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            },
-            {
-              "nom": "Légumes surgelés Irrésistible ou Selection, 500–750 g",
-              "aubaine": "2,88 $",
-              "qte": 1,
-              "unite": "sac",
-              "pas": 1,
-              "prixUnite": 2.88,
-              "achat": {
-                "qte": 1,
-                "label": "sac de 500–750 g"
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              2,
-              "c. à soupe d’huile"
-            ],
-            [
-              2,
-              "gousses d’ail"
-            ],
-            [
-              1,
-              "c. à thé de paprika"
-            ],
-            [
-              0.5,
-              "c. à thé d’origan"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Four à 220 °C. Enrober 1,5 lb de cuisses (≈ 2) d’huile, ail, paprika, origan, sel, poivre et du zeste et jus d’½ citron.",
-            "Rôtir sur une plaque 25 min, peau vers le haut.",
-            "Ajouter le sac de légumes surgelés autour du poulet, arroser d’huile et saler; poursuivre 15–20 min jusqu’à 74 °C près de l’os. Arroser du reste du citron.",
-            "Restes : l’autre moitié de la barquette (≈ 1,5 lb) sert à la recette chef; sinon, congeler les cuisses crues une à une (3 mois)."
-          ]
-        },
-        {
-          "nom": "Galettes de bœuf, sauce St-Hubert et salade romaine-concombre",
-          "temps": "30 min",
-          "icone": "boeuf",
-          "proteines": 43,
-          "ingredients": [
-            {
-              "nom": "Bœuf haché mi-maigre",
-              "aubaine": "4,77 $/lb (10,52 $/kg)",
-              "qte": 1,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 4.77,
-              "achat": {
-                "qte": 1,
-                "label": "barquette (≈ 1 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Sauce St-Hubert, 398 ml",
-              "aubaine": "1,25 $",
-              "qte": 1,
-              "unite": "boîte",
-              "pas": 1,
-              "prixUnite": 1.25,
-              "achat": {
-                "qte": 1,
-                "label": "boîte de 398 ml"
-              }
-            },
-            {
-              "nom": "Cœurs de laitue romaine, 3 un.",
-              "aubaine": "2,95 $",
-              "qte": 1,
-              "unite": "cœur",
-              "pas": 1,
-              "prixUnite": 0.983333,
-              "achat": {
-                "qte": 3,
-                "label": "paquet de 3 cœurs"
-              }
-            },
-            {
-              "nom": "Concombre anglais",
-              "aubaine": "1,25 $",
-              "qte": 0.5,
-              "unite": "concombre",
-              "pas": 0.5,
-              "prixUnite": 1.25,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              1,
-              "c. à soupe d’huile"
-            ],
-            [
-              0.5,
-              "oignon"
-            ],
-            [
-              1,
-              "gousse d’ail"
-            ],
-            [
-              1,
-              "c. à soupe d’huile (vinaigrette)"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Mélanger 1 lb de bœuf haché avec l’oignon râpé, l’ail, sel et poivre; former 4 galettes.",
-            "Cuire les galettes dans l’huile 4–5 min par côté jusqu’à 71 °C au centre.",
-            "Ajouter la sauce St-Hubert dans la poêle et laisser mijoter 3 min en nappant les galettes.",
-            "Servir avec la romaine et ½ concombre tranchés, arrosés d’huile, sel et poivre. Restes : les galettes cuites en sauce se congèlent 3 mois."
-          ]
-        },
-        {
-          "nom": "Ailes de poulet La Cage croustillantes, salade romaine, concombre et citron",
-          "temps": "25 min",
-          "icone": "poulet",
-          "proteines": 29,
-          "ingredients": [
-            {
-              "nom": "Ailes de poulet La Cage, 400–550 g (jeu. 3 et ven. 4)",
-              "aubaine": "7,99 $ (jeudi 3 et vendredi 4 seulement)",
-              "qte": 1,
-              "unite": "boîte",
-              "pas": 1,
-              "prixUnite": 7.99,
-              "achat": {
-                "qte": 1,
-                "label": "boîte de 400–550 g"
-              }
-            },
-            {
-              "nom": "Cœurs de laitue romaine, 3 un.",
-              "aubaine": "2,95 $",
-              "qte": 1,
-              "unite": "cœur",
-              "pas": 1,
-              "prixUnite": 0.983333,
-              "achat": {
-                "qte": 3,
-                "label": "paquet de 3 cœurs"
-              }
-            },
-            {
-              "nom": "Concombre anglais",
-              "aubaine": "1,25 $",
-              "qte": 0.5,
-              "unite": "concombre",
-              "pas": 0.5,
-              "prixUnite": 1.25,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            },
-            {
-              "nom": "Citrons",
-              "aubaine": "0,69 $ ch.",
-              "qte": 0.5,
-              "unite": "citron",
-              "pas": 0.5,
-              "prixUnite": 0.69,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              2,
-              "c. à soupe d’huile"
-            ],
-            [
-              0.5,
-              "c. à thé d’origan"
-            ],
-            [
-              1,
-              "gousse d’ail"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Acheter les ailes jeudi ou vendredi. Four à 220 °C (ou friteuse à air) : cuire les ailes surgelées selon l’emballage, 20–25 min, jusqu’à 74 °C.",
-            "Vinaigrette : jus d’½ citron, 2 c. à soupe d’huile, ail râpé, origan, sel et poivre.",
-            "Couper 1 cœur de romaine et ½ concombre; arroser de vinaigrette.",
-            "Servir les ailes avec la salade. Restes : les ailes non cuites restent au congélateur (3 mois); le concombre entamé, filmé, se garde 4 jours."
-          ]
-        },
-        {
-          "nom": "Cuisses de poulet poêlées, sauce crémeuse citron-thym et poires rôties",
-          "temps": "55 min",
-          "icone": "poulet",
-          "proteines": 47,
-          "chef": true,
-          "ingredients": [
-            {
-              "nom": "Cuisses de poulet frais",
-              "aubaine": "1,95 $/lb (4,30 $/kg)",
-              "qte": 1.5,
-              "unite": "lb",
-              "pas": 0.25,
-              "prixUnite": 1.95,
-              "achat": {
-                "qte": 3,
-                "label": "barquette (≈ 3 lb)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Citrons",
-              "aubaine": "0,69 $ ch.",
-              "qte": 1,
-              "unite": "citron",
-              "pas": 0.5,
-              "prixUnite": 0.69,
-              "achat": {
-                "qte": 1,
-                "label": ""
-              }
-            },
-            {
-              "nom": "Poires Anjou, Bosc ou rouges",
-              "aubaine": "1,44 $/lb (3,17 $/kg)",
+              "nom": "Poulet frais désossé",
+              "aubaine": "4,86 $/lb (10,71 $/kg)",
               "qte": 0.75,
               "unite": "lb",
               "pas": 0.25,
-              "prixUnite": 1.44,
+              "prixUnite": 4.86,
               "achat": {
-                "qte": 0.75,
-                "label": "2 poires (≈ 0,75 lb)",
+                "qte": 2,
+                "label": "barquette (≈ 2 lb)",
                 "estime": true
               }
             },
             {
-              "nom": "Crème 35 % à cuisson",
-              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ 473 ml",
-              "qte": 125,
-              "unite": "ml",
-              "pas": 25,
-              "prixUnite": 0.009493,
-              "achat": {
-                "qte": 473,
-                "label": "carton de 473 ml",
-                "estime": true
-              },
-              "horsSpecial": true
-            },
-            {
-              "nom": "Thym frais",
-              "aubaine": "Hors spécial · prix régulier ≈ 2,49 $ la barquette",
-              "qte": 0.5,
+              "nom": "Champignons blancs, 227 g",
+              "aubaine": "1,47 $",
+              "qte": 1,
               "unite": "barquette",
               "pas": 0.5,
-              "prixUnite": 2.49,
+              "prixUnite": 1.47,
               "achat": {
                 "qte": 1,
-                "label": "barquette de 28 g",
-                "estime": true
-              },
-              "horsSpecial": true
+                "label": "barquette de 227 g"
+              }
+            },
+            {
+              "nom": "Carottes, sac de 3 lb",
+              "aubaine": "0,99 $",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.33,
+              "achat": {
+                "qte": 3,
+                "label": "sac de 3 lb"
+              }
             }
           ],
           "gardeManger": [
@@ -2016,32 +1550,311 @@
               "c. à soupe d’huile"
             ],
             [
-              2,
-              "c. à soupe de beurre"
-            ],
-            [
               1,
-              "gousse d’ail"
-            ],
-            [
-              0.5,
-              "oignon"
+              "c. à soupe de beurre"
             ],
             [
               1,
               "c. à thé de cassonade"
             ],
             [
+              0.5,
+              "c. à thé de thym séché"
+            ],
+            [
+              1,
+              "gousse d’ail"
+            ],
+            [
               0,
               "sel et poivre"
             ]
           ],
           "etapes": [
-            "Four à 200 °C. Saler et poivrer 1,5 lb de cuisses; les saisir côté peau 8 min dans l’huile jusqu’à peau dorée et croustillante, retourner, puis finir au four 25 min jusqu’à 74 °C près de l’os.",
-            "Couper 2 poires en quartiers, les dorer dans 1 c. à soupe de beurre avec la cassonade 5 min, puis les mettre au four avec le poulet les 10 dernières minutes.",
-            "Sauce : retirer le gras de la poêle, fondre le reste du beurre, faire revenir l’oignon haché et l’ail 2 min, ajouter 125 ml de crème, le zeste d’un citron, 1 c. à soupe de jus et des feuilles de thym; réduire 3–4 min jusqu’à nappe.",
-            "Dresser le poulet sur la sauce, avec les poires et un filet de citron. Restes : le reste de la crème se garde 5 jours ouverte; le thym frais se congèle sur la branche."
+            "Couper 0,5 lb de carottes en bâtonnets; cuire 8 min à couvert avec ¼ tasse d’eau, le beurre et la cassonade, puis découvrir jusqu’à glacé.",
+            "Couper 0,75 lb de poulet en escalopes; saler, poivrer, thym. Saisir dans l’huile 5–6 min par côté jusqu’à 74 °C. Réserver.",
+            "Dans la même poêle, dorer 227 g de champignons tranchés avec l’ail 6 min; déglacer avec 2 c. à soupe d’eau en grattant les sucs.",
+            "Servir le poulet nappé de champignons avec les carottes. Restes : le reste du poulet (≈ 1,25 lb) se congèle cru en portions à plat (3 mois); carottes : 3 semaines au frigo."
           ]
+        },
+        {
+          "nom": "Saumon laqué à la sauce chili, carottes rôties et haricots verts",
+          "temps": "30 min",
+          "icone": "poisson",
+          "proteines": 34,
+          "ingredients": [
+            {
+              "nom": "Filet de saumon Atlantique ou Coho frais",
+              "aubaine": "9,85 $/lb (21,72 $/kg)",
+              "qte": 0.75,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 9.85,
+              "achat": {
+                "qte": 1,
+                "label": "filet (≈ 1 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Sauce chili Heinz, 455 ml",
+              "aubaine": "2,99 $",
+              "qte": 3,
+              "unite": "c. à soupe",
+              "pas": 1,
+              "prixUnite": 0.09967,
+              "achat": {
+                "qte": 30,
+                "label": "bouteille de 455 ml (≈ 30 c. à soupe)"
+              }
+            },
+            {
+              "nom": "Carottes, sac de 3 lb",
+              "aubaine": "0,99 $",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.33,
+              "achat": {
+                "qte": 3,
+                "label": "sac de 3 lb"
+              }
+            },
+            {
+              "nom": "Légumes Géant Vert ou Le Sieur, 341–398 ml",
+              "aubaine": "4 pour 5 $ (1,25 $ l’un)",
+              "qte": 1,
+              "unite": "boîte",
+              "pas": 1,
+              "prixUnite": 1.25,
+              "achat": {
+                "qte": 1,
+                "label": "boîte"
+              }
+            }
+          ],
+          "gardeManger": [
+            [
+              1,
+              "c. à soupe d’huile"
+            ],
+            [
+              1,
+              "c. à soupe de cassonade"
+            ],
+            [
+              1,
+              "gousse d’ail"
+            ],
+            [
+              0.5,
+              "c. à thé de paprika"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Four à 220 °C. Rôtir 0,5 lb de carottes en bâtonnets avec ½ c. à soupe d’huile, sel et poivre, 20 min.",
+            "Mélanger 3 c. à soupe de sauce chili Heinz, la cassonade, l’ail haché et le paprika.",
+            "Déposer 0,75 lb de saumon (2 pavés) sur la plaque à mi-cuisson, badigeonner de laque et cuire 10–12 min jusqu’à 63 °C. Réchauffer les légumes Géant Vert (haricots) égouttés dans le reste d’huile.",
+            "Restes : le saumon restant (≈ 0,25 lb) se congèle cru 3 mois; la sauce chili ouverte se garde 6 mois au frigo (burgers, boulettes)."
+          ]
+        },
+        {
+          "nom": "Frittata aux champignons et mozzarella, carottes râpées vinaigrette",
+          "temps": "30 min",
+          "icone": "vege",
+          "proteines": 28,
+          "ingredients": [
+            {
+              "nom": "Œufs blancs Selection, 12",
+              "aubaine": "2,95 $",
+              "qte": 6,
+              "unite": "œuf",
+              "pas": 1,
+              "prixUnite": 0.24583,
+              "achat": {
+                "qte": 12,
+                "label": "douzaine"
+              }
+            },
+            {
+              "nom": "Champignons blancs, 227 g",
+              "aubaine": "1,47 $",
+              "qte": 0.5,
+              "unite": "barquette",
+              "pas": 0.5,
+              "prixUnite": 1.47,
+              "achat": {
+                "qte": 1,
+                "label": "barquette de 227 g"
+              }
+            },
+            {
+              "nom": "Fromage Mozzarellissima Saputo, 500 g",
+              "aubaine": "5,99 $",
+              "qte": 80,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01198,
+              "achat": {
+                "qte": 500,
+                "label": "bloc de 500 g"
+              }
+            },
+            {
+              "nom": "Carottes, sac de 3 lb",
+              "aubaine": "0,99 $",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.33,
+              "achat": {
+                "qte": 3,
+                "label": "sac de 3 lb"
+              }
+            }
+          ],
+          "gardeManger": [
+            [
+              1,
+              "c. à soupe de beurre"
+            ],
+            [
+              0.5,
+              "oignon"
+            ],
+            [
+              0.5,
+              "c. à thé d’origan"
+            ],
+            [
+              1,
+              "c. à soupe d’huile"
+            ],
+            [
+              1,
+              "c. à thé de sucre"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Dorer ½ barquette de champignons tranchés et l’oignon dans le beurre 6 min, dans une poêle allant au four.",
+            "Battre 6 œufs avec l’origan, sel et poivre; verser, parsemer de 80 g de mozzarella râpée; cuire 5 min à feu doux.",
+            "Finir 8–10 min au four à 190 °C jusqu’à ce que le centre soit pris (71 °C). Râper 0,5 lb de carottes, assaisonner d’huile, sucre, sel et poivre.",
+            "Restes : la mozzarella restante se râpe et se congèle en sac (3 mois); les œufs restants se gardent 4 semaines au frigo."
+          ]
+        },
+        {
+          "nom": "Biftecks de contre-filet au poivre, sauce crème aux champignons et échalote, carottes glacées",
+          "temps": "40 min",
+          "icone": "boeuf",
+          "proteines": 37,
+          "ingredients": [
+            {
+              "nom": "Rôti de contre-filet (à trancher en biftecks)",
+              "aubaine": "8,75 $/lb (19,29 $/kg)",
+              "qte": 0.75,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 8.75,
+              "achat": {
+                "qte": 1.5,
+                "label": "petit rôti (≈ 1,5 lb)",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Champignons blancs, 227 g",
+              "aubaine": "1,47 $",
+              "qte": 0.5,
+              "unite": "barquette",
+              "pas": 0.5,
+              "prixUnite": 1.47,
+              "achat": {
+                "qte": 1,
+                "label": "barquette de 227 g"
+              }
+            },
+            {
+              "nom": "Carottes, sac de 3 lb",
+              "aubaine": "0,99 $",
+              "qte": 0.5,
+              "unite": "lb",
+              "pas": 0.25,
+              "prixUnite": 0.33,
+              "achat": {
+                "qte": 3,
+                "label": "sac de 3 lb"
+              }
+            },
+            {
+              "nom": "Échalote française",
+              "aubaine": "Hors spécial · prix régulier ≈ 0,50 $ l’unité",
+              "qte": 1,
+              "unite": "échalote",
+              "pas": 0.5,
+              "prixUnite": 0.5,
+              "achat": {
+                "qte": 1,
+                "label": "",
+                "estime": true
+              },
+              "horsSpecial": true
+            },
+            {
+              "nom": "Crème 35 % à cuisson, 473 ml",
+              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ le carton de 473 ml",
+              "qte": 125,
+              "unite": "ml",
+              "pas": 50,
+              "prixUnite": 0.00949,
+              "achat": {
+                "qte": 473,
+                "label": "carton de 473 ml",
+                "estime": true
+              },
+              "horsSpecial": true
+            }
+          ],
+          "gardeManger": [
+            [
+              2,
+              "c. à soupe de beurre"
+            ],
+            [
+              1,
+              "c. à thé d’huile"
+            ],
+            [
+              1,
+              "c. à thé de poivre concassé"
+            ],
+            [
+              1,
+              "c. à thé de cassonade"
+            ],
+            [
+              1,
+              "gousse d’ail"
+            ],
+            [
+              0,
+              "sel"
+            ]
+          ],
+          "etapes": [
+            "Trancher le rôti en biftecks de 2,5 cm; en garder 0,75 lb. Tempérer 15 min, saler et presser le poivre concassé sur les deux faces. Glacer 0,5 lb de carottes avec 1 c. à soupe de beurre, la cassonade et ¼ tasse d’eau.",
+            "Saisir les biftecks dans l’huile très chaude 3–4 min par côté jusqu’à 57 °C (mi-saignant) ou 71 °C (bien cuit); reposer 5 min sous papier.",
+            "Dans la même poêle, dorer ½ barquette de champignons tranchés, l’échalote ciselée et l’ail dans le reste du beurre; ajouter 125 ml de crème et le jus de repos, réduire jusqu’à nappante.",
+            "Napper les biftecks. Restes : les biftecks crus restants (≈ 0,75 lb) s’emballent un à un et se congèlent 6 mois; crème ouverte 5 jours."
+          ],
+          "chef": true
         }
       ],
       "speciaux": [
@@ -2049,44 +1862,36 @@
           "rayon": "Fruits et légumes",
           "items": [
             [
-              "Bleuets, 170 g",
+              "Canneberges, 340 g",
               "1,97 $"
             ],
             [
-              "Citrons",
-              "0,69 $ ch."
+              "Carottes, sac de 3 lb",
+              "0,99 $"
             ],
             [
-              "Limes",
-              "0,69 $ ch."
+              "Champignons blancs, 227 g",
+              "1,47 $"
             ],
             [
-              "Cœurs de laitue romaine, 3 un.",
-              "2,95 $"
+              "Framboises, 170 g",
+              "1,97 $"
             ],
             [
-              "Concombre anglais",
-              "1,25 $"
+              "Mûres, 170 g",
+              "1,67 $"
             ],
             [
-              "Oranges Navel, sac de 3 lb",
+              "Oignons jaunes, sac de 3 lb",
+              "0,99 $"
+            ],
+            [
+              "Pommes Empire, Spartan, Russet ou Rosinette, sac de 3 lb",
               "2,88 $"
             ],
             [
-              "Poires Anjou, Bosc ou rouges",
-              "1,44 $/lb (3,17 $/kg)"
-            ],
-            [
-              "Poires Roche",
-              "1,44 $/lb (3,17 $/kg)"
-            ],
-            [
-              "Poires asiatiques jaunes",
-              "1,44 $/lb (3,17 $/kg)"
-            ],
-            [
-              "Pomelo",
-              "2,38 $"
+              "Légumes Géant Vert ou Le Sieur, 341–398 ml",
+              "4 pour 5 $ (1,25 $ l’un)"
             ]
           ]
         },
@@ -2094,20 +1899,24 @@
           "rayon": "Boucherie et poissonnerie",
           "items": [
             [
-              "Bœuf haché mi-maigre",
-              "4,77 $/lb (10,52 $/kg)"
+              "Poulet frais désossé",
+              "4,86 $/lb (10,71 $/kg)"
             ],
             [
-              "Cuisses de poulet frais",
-              "1,95 $/lb (4,30 $/kg)"
+              "Rôti de contre-filet",
+              "8,75 $/lb (19,29 $/kg)"
             ],
             [
-              "Jeune dindon Flamingo",
-              "1,75 $/lb (3,86 $/kg)"
+              "Jambon fumé désossé Selection, 1,4 kg",
+              "12,99 $"
             ],
             [
-              "Osso buco de veau de lait",
-              "11,77 $/lb (25,95 $/kg)"
+              "Filet de saumon Atlantique ou Coho frais",
+              "9,85 $/lb (21,72 $/kg)"
+            ],
+            [
+              "Crevettes blanches du Pacifique Irrésistible, 1,35 kg",
+              "22,99 $"
             ]
           ]
         },
@@ -2115,50 +1924,12 @@
           "rayon": "Produits laitiers et fromages",
           "items": [
             [
-              "Fromage P’tit Québec Black Diamond, 300–400 g",
-              "4,97 $"
-            ],
-            [
-              "Burratini",
+              "Fromage Mozzarellissima Saputo, 500 g",
               "5,99 $"
             ],
             [
-              "Fromage Oka",
-              "5,99 $"
-            ],
-            [
-              "Margarine molle Becel, 637–800 g",
-              "5,77 $"
-            ],
-            [
-              "Jus réfrigéré Oasis, 2,5 L",
-              "5,55 $"
-            ]
-          ]
-        },
-        {
-          "rayon": "Surgelés",
-          "items": [
-            [
-              "Ailes de poulet La Cage, 400–550 g (jeudi 3 et vendredi 4 seulement)",
-              "7,99 $"
-            ],
-            [
-              "Légumes surgelés Irrésistible ou Selection, 500–750 g",
-              "2,88 $"
-            ],
-            [
-              "Pizza Ristorante ou Casa Di Mama, 320–410 g",
-              "3,47 $"
-            ]
-          ]
-        },
-        {
-          "rayon": "Boulangerie",
-          "items": [
-            [
-              "Muffins Irrésistible, 6 un., 600 g",
-              "4,44 $"
+              "Œufs blancs Selection, 12",
+              "2,95 $"
             ]
           ]
         },
@@ -2166,28 +1937,42 @@
           "rayon": "Épicerie",
           "items": [
             [
-              "Sauce St-Hubert, 398 ml",
-              "1,25 $"
+              "Céréales General Mills, formats variés",
+              "3,33 $"
             ],
             [
-              "Capsules de café Tassimo, 8–16 un.",
-              "5,96 $"
+              "Sauce chili Heinz, 455 ml",
+              "2,99 $"
             ],
             [
-              "Craquelins Premium Plus Christie, 402–481 g",
-              "3,77 $"
+              "Sauce Miracle Whip, 890 ml",
+              "2,99 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Collations et confiseries",
+          "items": [
+            [
+              "Biscuits Célébration Leclerc, 240–350 g",
+              "2,75 $"
             ],
             [
-              "Biscuits Whippet Dare, 230–285 g",
-              "1,99 $"
+              "Pastilles de chocolat Freddo, 720–800 g",
+              "12,99 $"
+            ]
+          ]
+        },
+        {
+          "rayon": "Boissons",
+          "items": [
+            [
+              "Eau gazéifiée Montellier, 10 × 355 ml (jeudi au samedi)",
+              "4,99 $"
             ],
             [
-              "Pattes d’ours Dare, 168–210 g",
-              "1,99 $"
-            ],
-            [
-              "Cocktail Clamato Mott’s, 1,89 L",
-              "2,49 $"
+              "Eau pétillante Bubbly, 12 × 355 ml (jeudi au samedi)",
+              "4,99 $"
             ]
           ]
         }
@@ -2198,39 +1983,41 @@
       "nom": "Costco",
       "recettes": [
         {
-          "nom": "Cannellonis gratinés en sauce crémeuse au bouillon d’os, prosciutto croustillant",
-          "temps": "45 min",
-          "icone": "pates",
-          "proteines": 44,
+          "nom": "Ailes Southern Crunch au four, trempette crémeuse chèvre et Philadelphia",
+          "temps": "35 min",
+          "icone": "poulet",
+          "proteines": 33,
           "ingredients": [
             {
-              "nom": "Cannellonis épinards et ricotta Olivieri, format double 1,16 kg",
-              "aubaine": "10,99 $ (−3 $, jusqu’au 6 déc.)",
-              "qte": 1,
-              "unite": "plateau",
-              "pas": 1,
-              "prixUnite": 5.495,
+              "nom": "Ailes de poulet Southern Crunch Olympic, 2 kg",
+              "aubaine": "6 $ de rabais · prix ≈ 18,99 $ (estimé)",
+              "qte": 600,
+              "unite": "g",
+              "pas": 50,
+              "prixUnite": 0.00949,
               "achat": {
-                "qte": 2,
-                "label": "format double (2 × 582 g)"
+                "qte": 2000,
+                "label": "sac de 2 kg",
+                "estime": true
               }
             },
             {
-              "nom": "Prosciutto tranché Cappola, 2 × 300 g",
-              "aubaine": "15,99 $ (−4 $, jusqu’au 6 déc.)",
-              "qte": 80,
+              "nom": "Fromage de chèvre frais Kirkland Signature, 2 × 300 g",
+              "aubaine": "2 $ de rabais · prix ≈ 8,99 $ (estimé)",
+              "qte": 60,
               "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.02665,
+              "pas": 25,
+              "prixUnite": 0.01498,
               "achat": {
                 "qte": 600,
-                "label": "paquet de 2 × 300 g"
+                "label": "paquet de 2 × 300 g",
+                "estime": true
               }
             },
             {
-              "nom": "Fromage à la crème original Philadelphia, 2 × 500 g",
-              "aubaine": "10,49 $ (−3 $, jusqu’au 20 déc.)",
-              "qte": 100,
+              "nom": "Fromage à la crème Philadelphia, 2 × 500 g",
+              "aubaine": "10,49 $ (−3 $)",
+              "qte": 60,
               "unite": "g",
               "pas": 25,
               "prixUnite": 0.01049,
@@ -2238,32 +2025,16 @@
                 "qte": 1000,
                 "label": "paquet de 2 × 500 g"
               }
-            },
-            {
-              "nom": "Bouillon d’os de bœuf Kettle & Fire, 6 × 470 ml",
-              "aubaine": "22,99 $ (−7 $, jusqu’au 6 déc.)",
-              "qte": 250,
-              "unite": "ml",
-              "pas": 50,
-              "prixUnite": 0.008152,
-              "achat": {
-                "qte": 2820,
-                "label": "caisse de 6 × 470 ml"
-              }
             }
           ],
           "gardeManger": [
             [
-              1,
-              "c. à soupe de beurre"
+              0.5,
+              "c. à thé de paprika"
             ],
             [
               1,
               "gousse d’ail"
-            ],
-            [
-              0.5,
-              "c. à thé de thym séché"
             ],
             [
               0,
@@ -2271,75 +2042,38 @@
             ]
           ],
           "etapes": [
-            "Four à 190 °C. Dans une casserole, fondre le beurre avec l’ail 30 s, ajouter 250 ml de bouillon d’os et 100 g de fromage à la crème; fouetter 3 min jusqu’à sauce lisse, ajouter thym, sel, poivre.",
-            "Déposer 1 plateau de cannellonis (582 g) dans un plat, napper de sauce, couvrir et cuire 25 min, puis découvrir 10 min jusqu’à 74 °C au centre.",
-            "Pendant ce temps, cuire 80 g de prosciutto sur une plaque 8–10 min jusqu’à croustillant; émietter sur les cannellonis.",
-            "Restes : le 2e plateau se congèle tel quel (3 mois); le prosciutto ouvert se garde 5 jours ou se congèle en tranches séparées; le bouillon ouvert se congèle en cubes."
+            "Four à 220 °C (ou friteuse à air à 200 °C). Étaler 600 g d’ailes surgelées sur une plaque grillagée.",
+            "Cuire 25–30 min en retournant à mi-cuisson, jusqu’à 74 °C près de l’os et panure bien croustillante.",
+            "Trempette : mélanger 60 g de chèvre, 60 g de fromage à la crème ramolli, l’ail râpé, 2 c. à soupe d’eau, sel et poivre; saupoudrer de paprika.",
+            "Restes : le reste du sac (≈ 1,4 kg) reste au congélateur (bien refermer, 6 mois); le 2e bloc de Philadelphia non ouvert se congèle 2 mois, le chèvre ouvert se garde 7 jours (ou se congèle en portions)."
           ]
         },
         {
-          "nom": "Croque-baguette au prosciutto, fromage à la crème et œuf miroir, cajous et canneberges",
+          "nom": "Saucisses cocktail laquées aux canneberges, rouleaux printaniers croustillants",
           "temps": "25 min",
           "icone": "porc",
-          "proteines": 49,
+          "proteines": 32,
           "ingredients": [
             {
-              "nom": "Baguettes au levain Kirkland Signature, 750 g",
-              "aubaine": "1,50 $ de rabais · prix ≈ 4,99 $ (estimé)",
-              "qte": 1,
-              "unite": "baguette",
-              "pas": 0.5,
-              "prixUnite": 2.495,
-              "achat": {
-                "qte": 2,
-                "label": "paquet de 750 g (≈ 2 baguettes)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Prosciutto tranché Cappola, 2 × 300 g",
-              "aubaine": "15,99 $ (−4 $, jusqu’au 6 déc.)",
-              "qte": 120,
+              "nom": "Saucisses à cocktail Olympic, 4 × 500 g",
+              "aubaine": "4 $ de rabais · prix ≈ 13,99 $ (estimé)",
+              "qte": 500,
               "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.02665,
+              "pas": 50,
+              "prixUnite": 0.007,
               "achat": {
-                "qte": 600,
-                "label": "paquet de 2 × 300 g"
-              }
-            },
-            {
-              "nom": "Fromage à la crème original Philadelphia, 2 × 500 g",
-              "aubaine": "10,49 $ (−3 $, jusqu’au 20 déc.)",
-              "qte": 80,
-              "unite": "g",
-              "pas": 25,
-              "prixUnite": 0.01049,
-              "achat": {
-                "qte": 1000,
-                "label": "paquet de 2 × 500 g"
-              }
-            },
-            {
-              "nom": "Noix de cajou crues Yupik, 1 kg",
-              "aubaine": "4 $ de rabais · prix ≈ 17,99 $ (estimé)",
-              "qte": 30,
-              "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.01799,
-              "achat": {
-                "qte": 1000,
-                "label": "sac de 1 kg",
+                "qte": 2000,
+                "label": "boîte de 4 × 500 g",
                 "estime": true
               }
             },
             {
               "nom": "Canneberges séchées Craisins Ocean Spray, 1,8 kg",
               "aubaine": "3 $ de rabais · prix ≈ 10,99 $ (estimé)",
-              "qte": 30,
+              "qte": 75,
               "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.006106,
+              "pas": 25,
+              "prixUnite": 0.00611,
               "achat": {
                 "qte": 1800,
                 "label": "sac de 1,8 kg",
@@ -2347,15 +2081,112 @@
               }
             },
             {
-              "nom": "Œufs gros, 12",
-              "aubaine": "Hors spécial · prix régulier ≈ 4,49 $ la douzaine",
-              "qte": 4,
-              "unite": "œuf",
+              "nom": "Rouleaux printaniers aux légumes Bibigo, 1,36 kg",
+              "aubaine": "3,50 $ de rabais · prix ≈ 13,49 $ (estimé)",
+              "qte": 6,
+              "unite": "rouleau",
               "pas": 1,
-              "prixUnite": 0.374167,
+              "prixUnite": 0.33725,
               "achat": {
-                "qte": 12,
-                "label": "douzaine",
+                "qte": 40,
+                "label": "sac de 1,36 kg (≈ 40 rouleaux)",
+                "estime": true
+              }
+            }
+          ],
+          "gardeManger": [
+            [
+              2,
+              "c. à soupe de cassonade"
+            ],
+            [
+              1,
+              "c. à thé de chili en poudre"
+            ],
+            [
+              1,
+              "c. à soupe d’huile"
+            ],
+            [
+              0,
+              "sel et poivre"
+            ]
+          ],
+          "etapes": [
+            "Four à 200 °C. Badigeonner 6 rouleaux printaniers d’huile et cuire 18–20 min en les retournant, jusqu’à 74 °C au centre.",
+            "Mijoter 75 g de Craisins avec ½ tasse d’eau, la cassonade et le chili 5 min; écraser à la fourchette pour une laque épaisse.",
+            "Ajouter 500 g de saucisses à cocktail (déjà cuites) et les rouler dans la laque 6–8 min, jusqu’à 74 °C et bien glacées.",
+            "Restes : les 3 autres paquets de saucisses se congèlent non ouverts (2 mois); les rouleaux restent au congélateur; les Craisins se gardent 1 an au sec (collation, salade)."
+          ]
+        },
+        {
+          "nom": "Spanakopita dorée, salade de grenade, chèvre et noix au miel",
+          "temps": "40 min",
+          "icone": "vege",
+          "proteines": 33,
+          "ingredients": [
+            {
+              "nom": "Spanakopita Cuisine Adventures, 1,36 kg",
+              "aubaine": "4 $ de rabais · prix ≈ 13,99 $ (estimé)",
+              "qte": 680,
+              "unite": "g",
+              "pas": 50,
+              "prixUnite": 0.01029,
+              "achat": {
+                "qte": 1360,
+                "label": "boîte de 1,36 kg",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Arilles de grenade, 4 × 4 oz",
+              "aubaine": "3 $ de rabais · prix ≈ 7,99 $ (estimé)",
+              "qte": 1,
+              "unite": "contenant",
+              "pas": 1,
+              "prixUnite": 1.9975,
+              "achat": {
+                "qte": 4,
+                "label": "paquet de 4 contenants",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Fromage de chèvre frais Kirkland Signature, 2 × 300 g",
+              "aubaine": "2 $ de rabais · prix ≈ 8,99 $ (estimé)",
+              "qte": 60,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01498,
+              "achat": {
+                "qte": 600,
+                "label": "paquet de 2 × 300 g",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Mélange de noix au miel rôties Savanna Orchards, 850 g",
+              "aubaine": "4 $ de rabais · prix ≈ 11,99 $ (estimé)",
+              "qte": 40,
+              "unite": "g",
+              "pas": 25,
+              "prixUnite": 0.01411,
+              "achat": {
+                "qte": 850,
+                "label": "sac de 850 g",
+                "estime": true
+              }
+            },
+            {
+              "nom": "Mesclun, 142 g",
+              "aubaine": "Hors spécial · prix régulier ≈ 3,99 $ la boîte de 142 g",
+              "qte": 1,
+              "unite": "boîte",
+              "pas": 1,
+              "prixUnite": 3.99,
+              "achat": {
+                "qte": 1,
+                "label": "boîte de 142 g",
                 "estime": true
               },
               "horsSpecial": true
@@ -2364,101 +2195,15 @@
           "gardeManger": [
             [
               2,
-              "c. à soupe de beurre"
-            ],
-            [
-              0.25,
-              "c. à thé de paprika"
-            ],
-            [
-              0,
-              "sel et poivre"
-            ]
-          ],
-          "etapes": [
-            "Four à 200 °C. Couper 1 baguette en deux puis sur la longueur; tartiner de 80 g de fromage à la crème, poivrer.",
-            "Garnir de 120 g de prosciutto et de 30 g de canneberges hachées; griller au four 8–10 min jusqu’à pain doré et prosciutto légèrement croustillant.",
-            "Faire mousser le beurre et cuire 4 œufs miroir jusqu’à blanc pris et jaune à votre goût; saupoudrer de paprika. Rôtir 30 g de cajous à sec 3 min.",
-            "Déposer les œufs sur les croques et parsemer de cajous concassés. Restes : la 2e baguette se congèle tranchée (2 mois); cajous et canneberges se gardent 6 mois dans un pot hermétique."
-          ]
-        },
-        {
-          "nom": "Soupe à l’oignon au bouillon d’os, croûtons au prosciutto et rouleaux de printemps",
-          "temps": "45 min",
-          "icone": "boeuf",
-          "proteines": 47,
-          "ingredients": [
-            {
-              "nom": "Bouillon d’os de bœuf Kettle & Fire, 6 × 470 ml",
-              "aubaine": "22,99 $ (−7 $, jusqu’au 6 déc.)",
-              "qte": 940,
-              "unite": "ml",
-              "pas": 50,
-              "prixUnite": 0.008152,
-              "achat": {
-                "qte": 2820,
-                "label": "caisse de 6 × 470 ml"
-              }
-            },
-            {
-              "nom": "Baguettes au levain Kirkland Signature, 750 g",
-              "aubaine": "1,50 $ de rabais · prix ≈ 4,99 $ (estimé)",
-              "qte": 0.5,
-              "unite": "baguette",
-              "pas": 0.5,
-              "prixUnite": 2.495,
-              "achat": {
-                "qte": 2,
-                "label": "paquet de 750 g (≈ 2 baguettes)",
-                "estime": true
-              }
-            },
-            {
-              "nom": "Prosciutto tranché Cappola, 2 × 300 g",
-              "aubaine": "15,99 $ (−4 $, jusqu’au 6 déc.)",
-              "qte": 40,
-              "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.02665,
-              "achat": {
-                "qte": 600,
-                "label": "paquet de 2 × 300 g"
-              }
-            },
-            {
-              "nom": "Rouleaux de printemps Bibigo, 1,36 kg",
-              "aubaine": "3,50 $ de rabais · prix ≈ 13,49 $ (estimé)",
-              "qte": 6,
-              "unite": "rouleau",
-              "pas": 1,
-              "prixUnite": 0.562083,
-              "achat": {
-                "qte": 24,
-                "label": "sac de 1,36 kg (≈ 24 rouleaux)",
-                "estime": true
-              }
-            }
-          ],
-          "gardeManger": [
-            [
-              3,
-              "oignons"
-            ],
-            [
-              2,
-              "c. à soupe de beurre"
+              "c. à soupe d’huile"
             ],
             [
               1,
-              "c. à thé de cassonade"
+              "c. à thé de sucre"
             ],
             [
               0.5,
-              "c. à thé de thym séché"
-            ],
-            [
-              1,
-              "c. à soupe de farine"
+              "c. à thé d’origan"
             ],
             [
               0,
@@ -2466,69 +2211,79 @@
             ]
           ],
           "etapes": [
-            "Émincer 3 oignons; les cuire dans le beurre avec la cassonade 20–25 min à feu moyen-doux jusqu’à caramélisation. Saupoudrer de farine et de thym, cuire 1 min.",
-            "Ajouter 940 ml (2 contenants) de bouillon d’os; mijoter 10 min, saler et poivrer. Pendant ce temps, cuire 6 rouleaux de printemps au four à 200 °C 18–20 min (ou selon l’emballage) jusqu’à 74 °C et croustillants.",
-            "Croûtons : trancher ½ baguette, couvrir de 40 g de prosciutto et griller 6–8 min au four.",
-            "Servir la soupe garnie de croûtons, avec les rouleaux à côté. Restes : les rouleaux restants restent au congélateur (6 mois); la soupe se congèle 3 mois."
+            "Four selon l’emballage (≈ 190 °C). Cuire 680 g de spanakopita (la moitié de la boîte) 25–30 min jusqu’à pâte dorée et 74 °C au centre.",
+            "Vinaigrette : 2 c. à soupe d’huile, sucre, origan, sel et poivre, avec 2 c. à soupe du jus des arilles.",
+            "Garnir le mesclun d’un contenant d’arilles de grenade, 60 g de chèvre émietté et 40 g de noix au miel; arroser de vinaigrette.",
+            "Restes : l’autre moitié de la spanakopita reste au congélateur (cuire sans décongeler); les 3 contenants d’arilles se gardent 5 jours au frigo ou se congèlent à plat; noix au sec 3 mois."
           ]
         },
         {
-          "nom": "Raviolis au homard, beurre blanc à la ciboulette et cajous torréfiés",
-          "temps": "35 min",
+          "nom": "Raviolis au homard poêlés, sauce crémeuse à l’échalote et ciboulette, perles de grenade",
+          "temps": "30 min",
           "icone": "crevette",
-          "proteines": 23,
-          "chef": true,
+          "proteines": 24,
           "ingredients": [
             {
-              "nom": "Raviolis au homard du Maine Rana, 2 × 369 g",
-              "aubaine": "14,49 $ (−4 $, jusqu’au 20 déc.)",
+              "nom": "Raviolis au homard Rana, 2 × 369 g",
+              "aubaine": "14,49 $ (−4 $)",
               "qte": 1,
-              "unite": "emballage",
+              "unite": "paquet",
               "pas": 1,
               "prixUnite": 7.245,
               "achat": {
                 "qte": 2,
-                "label": "paquet de 2 × 369 g"
+                "label": "paquet double (2 × 369 g)"
               }
             },
             {
-              "nom": "Noix de cajou crues Yupik, 1 kg",
-              "aubaine": "4 $ de rabais · prix ≈ 17,99 $ (estimé)",
-              "qte": 25,
+              "nom": "Fromage à la crème Philadelphia, 2 × 500 g",
+              "aubaine": "10,49 $ (−3 $)",
+              "qte": 80,
               "unite": "g",
-              "pas": 10,
-              "prixUnite": 0.01799,
+              "pas": 25,
+              "prixUnite": 0.01049,
               "achat": {
                 "qte": 1000,
-                "label": "sac de 1 kg",
+                "label": "paquet de 2 × 500 g"
+              }
+            },
+            {
+              "nom": "Arilles de grenade, 4 × 4 oz",
+              "aubaine": "3 $ de rabais · prix ≈ 7,99 $ (estimé)",
+              "qte": 1,
+              "unite": "contenant",
+              "pas": 1,
+              "prixUnite": 1.9975,
+              "achat": {
+                "qte": 4,
+                "label": "paquet de 4 contenants",
                 "estime": true
               }
             },
             {
-              "nom": "Vin blanc sec (pour la cuisine)",
-              "aubaine": "Hors spécial · prix régulier ≈ 14,95 $ 750 ml",
-              "qte": 125,
-              "unite": "ml",
-              "pas": 25,
-              "prixUnite": 0.019933,
+              "nom": "Échalote française",
+              "aubaine": "Hors spécial · prix régulier ≈ 0,50 $ l’unité",
+              "qte": 1,
+              "unite": "échalote",
+              "pas": 0.5,
+              "prixUnite": 0.5,
               "achat": {
-                "qte": 750,
-                "label": "bouteille de 750 ml",
+                "qte": 1,
+                "label": "",
                 "estime": true
               },
-              "taxable": true,
               "horsSpecial": true
             },
             {
               "nom": "Ciboulette fraîche",
               "aubaine": "Hors spécial · prix régulier ≈ 2,49 $ la barquette",
-              "qte": 0.5,
+              "qte": 1,
               "unite": "barquette",
-              "pas": 0.5,
+              "pas": 1,
               "prixUnite": 2.49,
               "achat": {
                 "qte": 1,
-                "label": "barquette de 28 g",
+                "label": "barquette",
                 "estime": true
               },
               "horsSpecial": true
@@ -2536,16 +2291,12 @@
           ],
           "gardeManger": [
             [
-              0.5,
-              "oignon"
-            ],
-            [
-              4,
-              "c. à soupe de beurre froid"
+              2,
+              "c. à soupe de beurre"
             ],
             [
               1,
-              "c. à soupe de beurre"
+              "gousse d’ail"
             ],
             [
               0,
@@ -2553,24 +2304,47 @@
             ]
           ],
           "etapes": [
-            "Torréfier 25 g de cajous à sec 3–4 min; concasser. Ciseler ½ barquette de ciboulette.",
-            "Beurre blanc : réduire l’oignon haché très fin dans 125 ml de vin blanc jusqu’à 2 c. à soupe de liquide (8–10 min). Hors du feu vif, incorporer 4 c. à soupe de beurre froid en dés, un à la fois, en fouettant; saler, poivrer, ajouter la ciboulette.",
-            "Cuire 1 emballage de raviolis à frémissement doux selon l’emballage; égoutter délicatement, puis les dorer 1 min par côté dans 1 c. à soupe de beurre.",
-            "Napper de beurre blanc et parsemer de cajous. Restes : le 2e emballage de raviolis se congèle (2 mois, cuire sans décongeler); le vin ouvert se garde 1 semaine au frigo ou se congèle en glaçons."
-          ]
+            "Cuire un paquet de raviolis (369 g) 4 min dans l’eau salée frémissante; réserver 1 tasse d’eau de cuisson.",
+            "Dorer les raviolis égouttés dans 1 c. à soupe de beurre 2 min par côté pour un fond croustillant; réserver.",
+            "Fondre l’échalote ciselée et l’ail dans le reste du beurre, ajouter 80 g de Philadelphia et ½ tasse d’eau de cuisson; fouetter jusqu’à sauce lisse et nappante, ajuster sel et poivre.",
+            "Napper les raviolis, finir de ciboulette ciselée et d’un contenant d’arilles de grenade. Restes : le 2e paquet de raviolis se congèle non ouvert (2 mois) et se cuit sans décongeler."
+          ],
+          "chef": true
         }
       ],
       "speciaux": [
         {
-          "rayon": "Charcuterie et fromages",
+          "rayon": "Boucherie et charcuterie",
           "items": [
             [
-              "Prosciutto tranché Cappola, 2 × 300 g (jusqu’au 6 déc.)",
-              "15,99 $ (−4 $)"
+              "Ailes de poulet Southern Crunch Olympic, 2 kg (jusqu’au 20 déc.)",
+              "6 $ de rabais"
             ],
             [
-              "Fromage à la crème original Philadelphia, 2 × 500 g (jusqu’au 20 déc.)",
+              "Saucisses à cocktail entièrement cuites Olympic, 4 × 500 g (jusqu’au 20 déc.)",
+              "4 $ de rabais"
+            ]
+          ]
+        },
+        {
+          "rayon": "Produits laitiers et fromages",
+          "items": [
+            [
+              "Fromage de chèvre frais Kirkland Signature, 2 × 300 g (jusqu’au 20 déc.)",
+              "2 $ de rabais"
+            ],
+            [
+              "Fromage à la crème Philadelphia, 2 × 500 g (jusqu’au 20 déc.)",
               "10,49 $ (−3 $)"
+            ]
+          ]
+        },
+        {
+          "rayon": "Fruits et légumes",
+          "items": [
+            [
+              "Arilles de grenade, 4 × 4 oz (jusqu’au 20 déc.)",
+              "3 $ de rabais"
             ]
           ]
         },
@@ -2578,12 +2352,12 @@
           "rayon": "Mets préparés et pâtes fraîches",
           "items": [
             [
-              "Cannellonis épinards et ricotta Olivieri, format double 2 × 582 g (jusqu’au 6 déc.)",
-              "10,99 $ (−3 $)"
-            ],
-            [
               "Raviolis au homard Rana, 2 × 369 g (jusqu’au 20 déc.)",
               "14,49 $ (−4 $)"
+            ],
+            [
+              "Spanakopita Cuisine Adventures, 1,36 kg (jusqu’au 20 déc.)",
+              "4 $ de rabais"
             ]
           ]
         },
@@ -2591,17 +2365,8 @@
           "rayon": "Surgelés",
           "items": [
             [
-              "Rouleaux de printemps Bibigo, 1,36 kg (jusqu’au 20 déc.)",
+              "Rouleaux printaniers aux légumes Bibigo, 1,36 kg (jusqu’au 20 déc.)",
               "3,50 $ de rabais"
-            ]
-          ]
-        },
-        {
-          "rayon": "Boulangerie",
-          "items": [
-            [
-              "Baguettes au levain Kirkland Signature, 750 g (jusqu’au 6 déc.)",
-              "1,50 $ de rabais"
             ]
           ]
         },
@@ -2609,20 +2374,20 @@
           "rayon": "Épicerie",
           "items": [
             [
-              "Bouillon d’os de bœuf Kettle & Fire, 6 × 470 ml (jusqu’au 6 déc.)",
-              "22,99 $ (−7 $)"
-            ],
-            [
-              "Noix de cajou crues Yupik, 1 kg (jusqu’au 6 déc.)",
-              "4 $ de rabais"
-            ],
-            [
               "Canneberges séchées Craisins Ocean Spray, 1,8 kg (jusqu’au 20 déc.)",
               "3 $ de rabais"
             ],
             [
-              "Café en grains Three Sisters bio Kicking Horse, 1 kg (jusqu’au 6 déc.)",
-              "23,99 $ (−6 $)"
+              "Mélange de noix au miel rôties Savanna Orchards, 850 g (jusqu’au 20 déc.)",
+              "4 $ de rabais"
+            ],
+            [
+              "Chocolat chaud Nestlé Carnation, 1,9 kg (jusqu’au 20 déc.)",
+              "4 $ de rabais"
+            ],
+            [
+              "Café Original Tim Hortons, 80 K-Cup (jusqu’au 20 déc.)",
+              "15 $ de rabais"
             ],
             [
               "Café instantané Riche Nescafé, 475 g (jusqu’au 20 déc.)",
@@ -2634,8 +2399,12 @@
           "rayon": "Collations",
           "items": [
             [
-              "Croustilles Ruffles assaisonnées, 612 g (jusqu’au 6 déc.)",
-              "2 $ de rabais"
+              "Mélange Munchies original Frito-Lay, 1,1 kg (jusqu’au 20 déc.)",
+              "2,50 $ de rabais"
+            ],
+            [
+              "Craquelins Crunchmaster Perfect Pairings, 4 × 142 g (jusqu’au 20 déc.)",
+              "4 $ de rabais"
             ],
             [
               "Croustilles de bagel bio Schwartz Brothers, 425 g (jusqu’au 20 déc.)",
@@ -2651,24 +2420,16 @@
           "rayon": "Desserts et chocolats",
           "items": [
             [
-              "Mini choux à la crème Poppies, 2 × 750 g (jusqu’au 6 déc.)",
-              "12,99 $ (−4 $)"
-            ],
-            [
               "Tiramisu Dessert Italiano, 6 × 85 g (jusqu’au 20 déc.)",
               "9,99 $ (−3 $)"
             ],
             [
-              "Assortiment de chocolats Godiva, 320 g (jusqu’au 6 déc.)",
-              "16,99 $ (−6 $)"
+              "Pralines classiques Lindt, 407 g (jusqu’au 20 déc.)",
+              "5 $ de rabais"
             ],
             [
               "Chocolats Lindor assortis Lindt, 900 g (jusqu’au 20 déc.)",
               "23,99 $ (−6 $)"
-            ],
-            [
-              "Caramels au sel de mer Sanders, 1,02 kg (jusqu’au 6 déc.)",
-              "4 $ de rabais"
             ]
           ]
         },
@@ -2676,7 +2437,7 @@
           "rayon": "Boissons",
           "items": [
             [
-              "Boisson protéinée Prime Shake biscuits à la crème, 18 × 325 ml (jusqu’au 20 déc.)",
+              "Boisson protéinée Prime biscuits à la crème, 18 × 325 ml (jusqu’au 20 déc.)",
               "31,99 $ (−8 $)"
             ],
             [
@@ -3036,10 +2797,6 @@
             [
               "Bacon Great Value, 375 g (dès le 10 déc.)",
               "3,97 $"
-            ],
-            [
-              "Jeune dindon salé, catégorie A, 5–7 kg (dès le 10 déc.)",
-              "23 $"
             ]
           ]
         },
